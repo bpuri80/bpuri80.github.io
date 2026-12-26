@@ -1,0 +1,95 @@
+﻿
+Q1. Revenue, orders and average order value by year, with year-over-year growth
+year | orders | revenue | avg_order_value | yoy_growth_pct
+2021 | 83 | 449.46 | 5.42 | None
+2022 | 83 | 481.45 | 5.8 | 7.1
+2023 | 83 | 469.58 | 5.66 | -2.5
+2024 | 83 | 477.53 | 5.75 | 1.7
+2025 | 80 | 450.58 | 5.63 | -5.6
+
+Q2. Top 10 countries by revenue, with share of total and cumulative share (Pareto)
+country | customers | revenue | pct_of_total | cumulative_pct
+USA | 13 | 523.06 | 22.5 | 22.5
+Canada | 8 | 303.96 | 13.1 | 35.5
+France | 5 | 195.1 | 8.4 | 43.9
+Brazil | 5 | 190.1 | 8.2 | 52.1
+Germany | 4 | 156.48 | 6.7 | 58.8
+United Kingdom | 3 | 112.86 | 4.8 | 63.6
+Czech Republic | 2 | 90.24 | 3.9 | 67.5
+Portugal | 2 | 77.24 | 3.3 | 70.8
+India | 2 | 75.26 | 3.2 | 74.0
+Chile | 1 | 46.62 | 2.0 | 76.1
+
+Q3. Top 10 customers by lifetime value, with their rank and first/last purchase
+CustomerId | customer | Country | orders | lifetime_value | first_purchase | last_purchase | ltv_rank
+6 | Helena Hol├╜ | Czech Republic | 7 | 49.62 | 2021-07-11 | 2025-11-13 | 1
+26 | Richard Cunningham | USA | 7 | 47.62 | 2021-11-07 | 2025-04-05 | 2
+57 | Luis Rojas | Chile | 7 | 46.62 | 2021-04-04 | 2024-10-14 | 3
+45 | Ladislav Kov├ícs | Hungary | 7 | 45.62 | 2022-01-08 | 2025-07-20 | 4
+46 | Hugh O'Reilly | Ireland | 7 | 45.62 | 2021-02-03 | 2025-11-04 | 4
+24 | Frank Ralston | USA | 7 | 43.62 | 2022-02-08 | 2025-08-20 | 6
+28 | Julia Barnett | USA | 7 | 43.62 | 2021-11-07 | 2025-05-19 | 6
+37 | Fynn Zimmermann | Germany | 7 | 43.62 | 2021-01-19 | 2025-06-03 | 6
+7 | Astrid Gruber | Austria | 7 | 42.62 | 2021-12-08 | 2025-06-19 | 9
+25 | Victor Stevens | USA | 7 | 42.62 | 2021-03-06 | 2025-12-05 | 9
+
+Q4. Customer value tiers using NTILE (quartiles): how concentrated is revenue?
+quartile | customers | revenue | pct_of_revenue | avg_ltv
+1 | 15 | 654.3 | 28.1 | 43.62
+2 | 15 | 584.3 | 25.1 | 38.95
+3 | 15 | 564.3 | 24.2 | 37.62
+4 | 14 | 525.7 | 22.6 | 37.55
+
+Q5. Revenue by genre (join across 4 tables), with rank
+genre | orders_containing | tracks_sold | revenue | pct_of_total
+Rock | 216 | 835 | 826.65 | 35.5
+Latin | 117 | 386 | 382.14 | 16.4
+Metal | 96 | 264 | 261.36 | 11.2
+Alternative & Punk | 93 | 244 | 241.56 | 10.4
+TV Shows | 19 | 47 | 93.53 | 4.0
+Jazz | 41 | 80 | 79.2 | 3.4
+Blues | 27 | 61 | 60.39 | 2.6
+Drama | 14 | 29 | 57.71 | 2.5
+
+Q6. Top 10 artists by revenue
+artist | albums_sold | tracks_sold | revenue
+Iron Maiden | 21 | 140 | 138.6
+U2 | 10 | 107 | 105.93
+Metallica | 10 | 91 | 90.09
+Led Zeppelin | 14 | 87 | 86.13
+Lost | 4 | 41 | 81.59
+The Office | 3 | 25 | 49.75
+Os Paralamas Do Sucesso | 3 | 45 | 44.55
+Deep Purple | 11 | 44 | 43.56
+Faith No More | 4 | 42 | 41.58
+Eric Clapton | 2 | 40 | 39.6
+
+Q7. Sales rep performance: customers, revenue and revenue per customer
+sales_rep | customers | revenue | revenue_per_customer
+Jane Peacock | 21 | 833.04 | 39.67
+Margaret Park | 20 | 775.4 | 38.77
+Steve Johnson | 18 | 720.16 | 40.01
+
+Q8. Repeat-purchase behaviour: how many customers bought in more than one year?
+active_years | customers | pct_of_customers
+3 | 13 | 22.0
+4 | 37 | 62.7
+5 | 9 | 15.3
+
+Q9. Cohort retention: of customers acquired in each year, what share bought again in later years?
+cohort | cohort_size | returned_later | pct_returned
+2021 | 46 | 46 | 100.0
+2022 | 13 | 13 | 100.0
+
+Q10. At-risk customers: high lifetime value but no purchase in the last 12 months
+customer | Country | lifetime_value | last_purchase
+Luis Rojas | Chile | 46.62 | 2024-10-14
+Jack Smith | USA | 39.62 | 2024-07-31
+Jo├úo Fernandes | Portugal | 39.62 | 2024-10-01
+Jennifer Peterson | Canada | 38.62 | 2024-12-15
+Tim Goyer | USA | 38.62 | 2024-09-13
+Dominique Lefebvre | France | 38.62 | 2024-08-13
+Joakim Johansson | Sweden | 38.62 | 2024-12-02
+Leonie K├╢hler | Germany | 37.62 | 2024-07-13
+Fernanda Ramos | Brazil | 37.62 | 2024-11-01
+Hannah Schneider | Germany | 37.62 | 2024-11-14

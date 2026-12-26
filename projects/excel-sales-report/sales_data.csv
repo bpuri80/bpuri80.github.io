@@ -1,0 +1,1201 @@
+Order ID,Order Date,Region,Category,Product,Segment,Quantity,Unit Price,Discount
+ORD3137,2025-01-01,East,Accessories,USB-C Hub,Consumer,2,45,0
+ORD2534,2025-01-02,West,Accessories,Mechanical Keyboard,Small Business,6,80,0
+ORD2608,2025-01-02,North,Laptops,Gaming 16 Laptop,Enterprise,6,1600,0.2
+ORD2846,2025-01-02,North,Software,Office Suite,Consumer,7,130,0.05
+ORD2280,2025-01-03,West,Monitors,27in 4K Monitor,Small Business,2,420,0.15
+ORD2397,2025-01-03,South,Accessories,Mechanical Keyboard,Small Business,8,80,0
+ORD2866,2025-01-03,West,Monitors,24in Monitor,Consumer,3,180,0.1
+ORD3162,2025-01-03,North,Software,Security Suite,Consumer,6,60,0.05
+ORD2614,2025-01-04,North,Laptops,Gaming 16 Laptop,Small Business,3,1600,0
+ORD2742,2025-01-04,North,Monitors,27in 4K Monitor,Consumer,3,420,0.15
+ORD3172,2025-01-04,North,Accessories,USB-C Hub,Small Business,5,45,0
+ORD2252,2025-01-05,East,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD2791,2025-01-05,East,Accessories,USB-C Hub,Small Business,3,45,0
+ORD2059,2025-01-06,South,Accessories,Mechanical Keyboard,Small Business,1,80,0.1
+ORD3186,2025-01-06,West,Laptops,Pro 14 Laptop,Consumer,2,1200,0
+ORD2088,2025-01-07,West,Accessories,Mechanical Keyboard,Consumer,7,80,0.1
+ORD2590,2025-01-07,West,Accessories,USB-C Hub,Small Business,5,45,0.1
+ORD2597,2025-01-07,North,Monitors,27in 4K Monitor,Consumer,1,420,0.05
+ORD2749,2025-01-07,South,Accessories,Mechanical Keyboard,Consumer,7,80,0
+ORD2343,2025-01-08,East,Laptops,Air 13 Laptop,Small Business,3,900,0
+ORD2461,2025-01-08,North,Accessories,Wireless Mouse,Small Business,2,25,0.15
+ORD2635,2025-01-08,South,Software,Security Suite,Consumer,3,60,0
+ORD2799,2025-01-08,East,Accessories,Wireless Mouse,Consumer,1,25,0
+ORD2902,2025-01-09,South,Laptops,Air 13 Laptop,Small Business,2,900,0.1
+ORD3097,2025-01-09,South,Accessories,Wireless Mouse,Small Business,8,25,0
+ORD2304,2025-01-10,West,Accessories,Mechanical Keyboard,Small Business,8,80,0
+ORD2308,2025-01-10,West,Accessories,Mechanical Keyboard,Small Business,1,80,0.05
+ORD2483,2025-01-10,East,Laptops,Air 13 Laptop,Consumer,1,900,0
+ORD2904,2025-01-10,West,Accessories,Mechanical Keyboard,Consumer,1,80,0
+ORD3105,2025-01-10,North,Accessories,Wireless Mouse,Small Business,8,25,0
+ORD3123,2025-01-10,North,Software,Security Suite,Enterprise,5,60,0.1
+ORD2462,2025-01-11,North,Software,Office Suite,Enterprise,10,130,0.1
+ORD2027,2025-01-12,North,Software,Security Suite,Consumer,1,60,0.1
+ORD2156,2025-01-12,North,Software,Security Suite,Consumer,8,60,0
+ORD2171,2025-01-12,North,Accessories,Mechanical Keyboard,Consumer,6,80,0.1
+ORD2210,2025-01-12,North,Accessories,Mechanical Keyboard,Consumer,4,80,0.05
+ORD2433,2025-01-12,East,Accessories,Wireless Mouse,Small Business,4,25,0
+ORD2823,2025-01-12,South,Monitors,24in Monitor,Consumer,2,180,0
+ORD2887,2025-01-12,West,Laptops,Pro 14 Laptop,Consumer,2,1200,0.05
+ORD2678,2025-01-13,North,Software,Office Suite,Consumer,6,130,0
+ORD2896,2025-01-13,West,Software,Office Suite,Small Business,7,130,0
+ORD2943,2025-01-13,North,Accessories,Mechanical Keyboard,Consumer,7,80,0.15
+ORD3001,2025-01-13,East,Monitors,27in 4K Monitor,Consumer,2,420,0
+ORD2031,2025-01-15,West,Monitors,27in 4K Monitor,Consumer,3,420,0.1
+ORD2091,2025-01-15,West,Accessories,USB-C Hub,Small Business,2,45,0
+ORD2676,2025-01-15,North,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD3019,2025-01-15,South,Accessories,USB-C Hub,Consumer,3,45,0.05
+ORD3090,2025-01-15,West,Monitors,27in 4K Monitor,Enterprise,4,420,0.15
+ORD2616,2025-01-16,East,Laptops,Air 13 Laptop,Enterprise,3,900,0.2
+ORD2992,2025-01-16,East,Monitors,27in 4K Monitor,Consumer,2,420,0.15
+ORD2532,2025-01-17,North,Accessories,USB-C Hub,Small Business,3,45,0
+ORD2203,2025-01-18,South,Accessories,Wireless Mouse,Enterprise,32,25,0.1
+ORD2356,2025-01-18,South,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD3006,2025-01-18,North,Accessories,Wireless Mouse,Small Business,8,25,0
+ORD2418,2025-01-19,North,Accessories,USB-C Hub,Small Business,7,45,0.05
+ORD3035,2025-01-19,North,Laptops,Pro 14 Laptop,Enterprise,10,1200,0.2
+ORD3133,2025-01-19,East,Monitors,24in Monitor,Small Business,2,180,0.05
+ORD2011,2025-01-21,West,Laptops,Gaming 16 Laptop,Small Business,2,1600,0
+ORD2104,2025-01-21,North,Laptops,Gaming 16 Laptop,Enterprise,12,1600,0.1
+ORD2136,2025-01-21,West,Accessories,Wireless Mouse,Consumer,4,25,0
+ORD2245,2025-01-21,East,Accessories,Wireless Mouse,Consumer,3,25,0
+ORD2293,2025-01-21,West,Accessories,USB-C Hub,Consumer,3,45,0.1
+ORD2807,2025-01-21,South,Laptops,Gaming 16 Laptop,Small Business,1,1600,0.1
+ORD2567,2025-01-22,East,Monitors,27in 4K Monitor,Consumer,2,420,0
+ORD2650,2025-01-22,West,Accessories,USB-C Hub,Consumer,4,45,0
+ORD3062,2025-01-22,South,Laptops,Gaming 16 Laptop,Consumer,1,1600,0
+ORD2349,2025-01-23,South,Accessories,Wireless Mouse,Consumer,3,25,0.1
+ORD2466,2025-01-23,North,Laptops,Gaming 16 Laptop,Enterprise,4,1600,0.15
+ORD2598,2025-01-23,North,Accessories,Wireless Mouse,Enterprise,30,25,0.15
+ORD2984,2025-01-23,North,Accessories,USB-C Hub,Consumer,5,45,0
+ORD2675,2025-01-24,North,Laptops,Gaming 16 Laptop,Consumer,3,1600,0
+ORD2806,2025-01-24,East,Software,Office Suite,Enterprise,4,130,0.2
+ORD2815,2025-01-24,West,Monitors,24in Monitor,Consumer,2,180,0
+ORD2935,2025-01-24,East,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD3056,2025-01-24,West,Accessories,Wireless Mouse,Consumer,6,25,0.1
+ORD2254,2025-01-26,South,Monitors,24in Monitor,Small Business,1,180,0
+ORD2471,2025-01-26,South,Accessories,USB-C Hub,Small Business,6,45,0.05
+ORD2505,2025-01-26,North,Software,Security Suite,Consumer,3,60,0.05
+ORD2790,2025-01-26,West,Laptops,Air 13 Laptop,Consumer,3,900,0.15
+ORD2890,2025-01-26,East,Accessories,USB-C Hub,Enterprise,4,45,0.2
+ORD3189,2025-01-26,North,Laptops,Air 13 Laptop,Small Business,2,900,0.1
+ORD2275,2025-01-27,North,Accessories,USB-C Hub,Consumer,2,45,0.1
+ORD2309,2025-01-27,West,Accessories,Wireless Mouse,Enterprise,28,25,0.15
+ORD2697,2025-01-27,North,Accessories,USB-C Hub,Enterprise,6,45,0.2
+ORD2700,2025-01-27,North,Software,Office Suite,Small Business,2,130,0
+ORD3077,2025-01-27,North,Monitors,24in Monitor,Consumer,1,180,0
+ORD2114,2025-01-28,North,Software,Office Suite,Consumer,1,130,0
+ORD2537,2025-01-28,East,Monitors,24in Monitor,Consumer,3,180,0.1
+ORD2609,2025-01-28,East,Accessories,Mechanical Keyboard,Consumer,1,80,0.1
+ORD2816,2025-01-28,North,Software,Security Suite,Consumer,6,60,0.05
+ORD2440,2025-01-29,South,Monitors,27in 4K Monitor,Consumer,1,420,0
+ORD2680,2025-01-29,West,Accessories,Mechanical Keyboard,Consumer,1,80,0.15
+ORD3070,2025-01-29,North,Monitors,24in Monitor,Consumer,2,180,0.15
+ORD2266,2025-01-30,East,Accessories,Wireless Mouse,Enterprise,5,25,0.15
+ORD2291,2025-01-30,West,Software,Office Suite,Enterprise,5,130,0.2
+ORD2435,2025-01-30,West,Accessories,Wireless Mouse,Consumer,6,25,0.15
+ORD2643,2025-01-30,North,Accessories,USB-C Hub,Consumer,7,45,0
+ORD2751,2025-01-30,South,Laptops,Gaming 16 Laptop,Enterprise,3,1600,0.2
+ORD2812,2025-01-30,East,Software,Office Suite,Consumer,8,130,0
+ORD3022,2025-01-30,East,Software,Security Suite,Enterprise,5,60,0.2
+ORD2007,2025-01-31,East,Accessories,USB-C Hub,Consumer,6,45,0.05
+ORD2378,2025-01-31,North,Accessories,Wireless Mouse,Consumer,5,25,0
+ORD2644,2025-01-31,West,Accessories,Wireless Mouse,Small Business,6,25,0
+ORD2256,2025-02-01,North,Monitors,24in Monitor,Consumer,2,180,0.15
+ORD2301,2025-02-01,South,Laptops,Gaming 16 Laptop,Consumer,3,1600,0
+ORD2054,2025-02-02,North,Software,Office Suite,Enterprise,4,130,0.15
+ORD2396,2025-02-02,South,Monitors,24in Monitor,Enterprise,5,180,0.15
+ORD2622,2025-02-02,East,Software,Office Suite,Consumer,1,130,0.15
+ORD2628,2025-02-02,East,Accessories,Wireless Mouse,Consumer,3,25,0.1
+ORD3017,2025-02-02,West,Laptops,Gaming 16 Laptop,Enterprise,3,1600,0.1
+ORD3093,2025-02-02,East,Software,Security Suite,Enterprise,4,60,0.15
+ORD2160,2025-02-03,West,Monitors,24in Monitor,Consumer,2,180,0
+ORD2451,2025-02-03,West,Software,Security Suite,Consumer,7,60,0.05
+ORD2982,2025-02-03,North,Laptops,Pro 14 Laptop,Consumer,3,1200,0.15
+ORD2987,2025-02-03,North,Software,Security Suite,Small Business,2,60,0.1
+ORD3115,2025-02-03,North,Laptops,Pro 14 Laptop,Small Business,3,1200,0.15
+ORD2335,2025-02-04,East,Laptops,Air 13 Laptop,Small Business,3,900,0.1
+ORD2351,2025-02-04,North,Accessories,USB-C Hub,Small Business,7,45,0
+ORD2502,2025-02-04,South,Accessories,Mechanical Keyboard,Consumer,4,80,0.05
+ORD2577,2025-02-04,West,Accessories,USB-C Hub,Consumer,4,45,0
+ORD2695,2025-02-04,North,Monitors,24in Monitor,Consumer,2,180,0.15
+ORD3144,2025-02-05,East,Laptops,Gaming 16 Laptop,Enterprise,4,1600,0.1
+ORD2228,2025-02-06,East,Accessories,Wireless Mouse,Small Business,4,25,0
+ORD2300,2025-02-06,North,Monitors,27in 4K Monitor,Small Business,2,420,0.1
+ORD2579,2025-02-06,North,Software,Office Suite,Consumer,3,130,0.05
+ORD2864,2025-02-06,North,Monitors,24in Monitor,Consumer,2,180,0.15
+ORD2906,2025-02-06,North,Monitors,27in 4K Monitor,Consumer,3,420,0
+ORD3159,2025-02-06,West,Accessories,Mechanical Keyboard,Consumer,5,80,0.1
+ORD3196,2025-02-06,East,Accessories,Wireless Mouse,Enterprise,20,25,0.2
+ORD2010,2025-02-07,North,Accessories,Mechanical Keyboard,Consumer,8,80,0.05
+ORD2235,2025-02-08,North,Accessories,USB-C Hub,Consumer,1,45,0.15
+ORD2338,2025-02-08,West,Accessories,Wireless Mouse,Small Business,5,25,0.15
+ORD2750,2025-02-08,North,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD3106,2025-02-08,East,Accessories,Wireless Mouse,Consumer,8,25,0.1
+ORD3168,2025-02-08,West,Accessories,USB-C Hub,Small Business,2,45,0
+ORD2089,2025-02-09,South,Accessories,Mechanical Keyboard,Enterprise,10,80,0.1
+ORD3083,2025-02-09,North,Accessories,Wireless Mouse,Consumer,8,25,0.15
+ORD2621,2025-02-10,East,Laptops,Air 13 Laptop,Consumer,2,900,0
+ORD3084,2025-02-10,South,Accessories,USB-C Hub,Enterprise,20,45,0.15
+ORD2168,2025-02-11,South,Laptops,Gaming 16 Laptop,Enterprise,8,1600,0.15
+ORD2767,2025-02-12,East,Software,Security Suite,Small Business,1,60,0
+ORD2531,2025-02-13,West,Accessories,Wireless Mouse,Consumer,7,25,0.05
+ORD3101,2025-02-13,West,Laptops,Gaming 16 Laptop,Enterprise,3,1600,0.15
+ORD2734,2025-02-14,West,Software,Security Suite,Consumer,8,60,0
+ORD3058,2025-02-14,North,Monitors,24in Monitor,Small Business,2,180,0.1
+ORD3183,2025-02-14,North,Laptops,Pro 14 Laptop,Consumer,3,1200,0.15
+ORD2058,2025-02-15,West,Laptops,Pro 14 Laptop,Consumer,1,1200,0.05
+ORD2494,2025-02-16,North,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD2626,2025-02-16,East,Laptops,Air 13 Laptop,Small Business,3,900,0.15
+ORD2685,2025-02-17,West,Accessories,Mechanical Keyboard,Consumer,4,80,0.1
+ORD2722,2025-02-17,North,Accessories,USB-C Hub,Small Business,6,45,0
+ORD2200,2025-02-18,South,Accessories,USB-C Hub,Consumer,1,45,0
+ORD2325,2025-02-18,East,Monitors,27in 4K Monitor,Consumer,3,420,0.15
+ORD2612,2025-02-18,North,Accessories,Wireless Mouse,Consumer,5,25,0
+ORD3067,2025-02-18,East,Accessories,USB-C Hub,Small Business,2,45,0.1
+ORD2459,2025-02-19,East,Accessories,Mechanical Keyboard,Consumer,6,80,0.15
+ORD3109,2025-02-19,South,Software,Office Suite,Consumer,4,130,0.15
+ORD2639,2025-02-20,East,Monitors,24in Monitor,Consumer,2,180,0.05
+ORD2779,2025-02-20,South,Accessories,Mechanical Keyboard,Small Business,7,80,0
+ORD3181,2025-02-20,East,Laptops,Gaming 16 Laptop,Consumer,3,1600,0
+ORD2645,2025-02-21,North,Accessories,Mechanical Keyboard,Small Business,3,80,0
+ORD3013,2025-02-21,South,Laptops,Pro 14 Laptop,Small Business,3,1200,0.15
+ORD3040,2025-02-21,East,Laptops,Air 13 Laptop,Consumer,3,900,0.15
+ORD3147,2025-02-21,South,Accessories,Wireless Mouse,Consumer,5,25,0
+ORD3169,2025-02-21,South,Monitors,27in 4K Monitor,Consumer,2,420,0
+ORD2006,2025-02-22,East,Accessories,Mechanical Keyboard,Consumer,2,80,0.1
+ORD2023,2025-02-22,North,Laptops,Pro 14 Laptop,Enterprise,6,1200,0.1
+ORD2033,2025-02-22,North,Laptops,Pro 14 Laptop,Consumer,3,1200,0
+ORD2207,2025-02-22,North,Monitors,24in Monitor,Consumer,1,180,0
+ORD2251,2025-02-22,North,Accessories,Wireless Mouse,Small Business,7,25,0
+ORD2303,2025-02-22,South,Accessories,Wireless Mouse,Consumer,4,25,0
+ORD2881,2025-02-22,East,Accessories,Mechanical Keyboard,Small Business,4,80,0.1
+ORD2945,2025-02-22,South,Monitors,24in Monitor,Consumer,3,180,0
+ORD2969,2025-02-22,North,Monitors,24in Monitor,Small Business,1,180,0
+ORD3076,2025-02-22,East,Software,Security Suite,Small Business,1,60,0
+ORD2129,2025-02-23,West,Accessories,Wireless Mouse,Consumer,7,25,0.05
+ORD2281,2025-02-23,East,Accessories,Mechanical Keyboard,Consumer,8,80,0.05
+ORD2138,2025-02-24,East,Monitors,27in 4K Monitor,Consumer,2,420,0
+ORD2271,2025-02-24,South,Accessories,Wireless Mouse,Consumer,1,25,0
+ORD2341,2025-02-24,South,Software,Office Suite,Small Business,1,130,0
+ORD2593,2025-02-24,West,Accessories,Mechanical Keyboard,Consumer,2,80,0
+ORD2719,2025-02-24,East,Software,Office Suite,Consumer,7,130,0
+ORD3132,2025-02-24,South,Laptops,Pro 14 Laptop,Enterprise,2,1200,0.1
+ORD2562,2025-02-25,East,Accessories,Mechanical Keyboard,Consumer,8,80,0
+ORD2415,2025-02-26,North,Accessories,Wireless Mouse,Small Business,5,25,0.15
+ORD2569,2025-02-26,West,Laptops,Pro 14 Laptop,Enterprise,6,1200,0.15
+ORD2789,2025-02-26,East,Software,Office Suite,Small Business,1,130,0
+ORD2371,2025-02-27,West,Monitors,27in 4K Monitor,Enterprise,6,420,0.1
+ORD2563,2025-02-27,North,Software,Security Suite,Small Business,7,60,0.15
+ORD2584,2025-02-27,South,Accessories,USB-C Hub,Consumer,1,45,0
+ORD2629,2025-02-27,East,Monitors,27in 4K Monitor,Enterprise,6,420,0.1
+ORD2670,2025-02-27,North,Laptops,Air 13 Laptop,Small Business,3,900,0
+ORD3107,2025-02-27,South,Accessories,Mechanical Keyboard,Enterprise,35,80,0.2
+ORD3187,2025-02-27,North,Accessories,Wireless Mouse,Small Business,1,25,0
+ORD2403,2025-02-28,North,Software,Office Suite,Small Business,2,130,0
+ORD2285,2025-03-01,East,Laptops,Pro 14 Laptop,Small Business,1,1200,0.15
+ORD2819,2025-03-01,North,Accessories,USB-C Hub,Consumer,3,45,0
+ORD2841,2025-03-01,South,Accessories,USB-C Hub,Enterprise,16,45,0.2
+ORD2998,2025-03-01,South,Accessories,Wireless Mouse,Consumer,7,25,0
+ORD2824,2025-03-02,West,Monitors,27in 4K Monitor,Small Business,1,420,0.15
+ORD2897,2025-03-02,East,Accessories,Mechanical Keyboard,Consumer,7,80,0
+ORD3030,2025-03-02,East,Monitors,24in Monitor,Enterprise,6,180,0.2
+ORD2647,2025-03-03,East,Accessories,Mechanical Keyboard,Consumer,1,80,0.15
+ORD2658,2025-03-03,South,Accessories,Wireless Mouse,Enterprise,12,25,0.1
+ORD2693,2025-03-03,West,Monitors,27in 4K Monitor,Small Business,2,420,0.1
+ORD2025,2025-03-04,North,Accessories,Mechanical Keyboard,Consumer,5,80,0
+ORD2049,2025-03-04,West,Laptops,Gaming 16 Laptop,Small Business,2,1600,0
+ORD2314,2025-03-04,East,Accessories,Wireless Mouse,Consumer,5,25,0
+ORD2361,2025-03-04,East,Laptops,Air 13 Laptop,Small Business,2,900,0
+ORD2479,2025-03-04,South,Monitors,27in 4K Monitor,Consumer,2,420,0.15
+ORD2960,2025-03-04,North,Accessories,Wireless Mouse,Consumer,2,25,0.15
+ORD3041,2025-03-04,East,Accessories,Wireless Mouse,Small Business,6,25,0
+ORD2212,2025-03-05,South,Accessories,USB-C Hub,Small Business,7,45,0
+ORD3044,2025-03-05,South,Laptops,Air 13 Laptop,Small Business,1,900,0.1
+ORD2754,2025-03-06,West,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD3010,2025-03-06,South,Accessories,Mechanical Keyboard,Consumer,8,80,0
+ORD2101,2025-03-07,North,Monitors,27in 4K Monitor,Enterprise,4,420,0.1
+ORD2914,2025-03-07,West,Accessories,Wireless Mouse,Consumer,3,25,0
+ORD2488,2025-03-08,West,Laptops,Gaming 16 Laptop,Small Business,1,1600,0.15
+ORD2698,2025-03-08,North,Monitors,24in Monitor,Consumer,1,180,0.15
+ORD3163,2025-03-08,West,Accessories,USB-C Hub,Small Business,1,45,0.15
+ORD2521,2025-03-09,South,Monitors,24in Monitor,Consumer,3,180,0.15
+ORD2576,2025-03-09,East,Software,Security Suite,Small Business,5,60,0.15
+ORD3047,2025-03-09,West,Monitors,24in Monitor,Consumer,2,180,0.05
+ORD2173,2025-03-10,North,Monitors,24in Monitor,Consumer,1,180,0.15
+ORD2954,2025-03-10,West,Accessories,Wireless Mouse,Small Business,2,25,0.05
+ORD2379,2025-03-11,East,Accessories,Mechanical Keyboard,Consumer,4,80,0
+ORD2410,2025-03-11,South,Software,Office Suite,Small Business,6,130,0
+ORD2436,2025-03-11,North,Accessories,USB-C Hub,Enterprise,12,45,0.1
+ORD2856,2025-03-11,East,Monitors,27in 4K Monitor,Consumer,3,420,0
+ORD2934,2025-03-11,North,Monitors,24in Monitor,Enterprise,15,180,0.15
+ORD2959,2025-03-11,East,Accessories,Wireless Mouse,Consumer,1,25,0.15
+ORD3023,2025-03-11,East,Accessories,Wireless Mouse,Small Business,7,25,0
+ORD2555,2025-03-12,North,Software,Security Suite,Consumer,1,60,0.05
+ORD2662,2025-03-12,South,Accessories,Mechanical Keyboard,Enterprise,10,80,0.1
+ORD3026,2025-03-12,North,Accessories,Mechanical Keyboard,Consumer,1,80,0.05
+ORD3174,2025-03-12,East,Software,Security Suite,Consumer,1,60,0
+ORD2039,2025-03-13,South,Software,Office Suite,Consumer,4,130,0
+ORD2227,2025-03-13,East,Accessories,USB-C Hub,Consumer,1,45,0
+ORD2139,2025-03-14,North,Software,Office Suite,Small Business,4,130,0
+ORD2147,2025-03-14,East,Software,Office Suite,Small Business,6,130,0.15
+ORD2178,2025-03-14,South,Accessories,USB-C Hub,Small Business,7,45,0.1
+ORD2797,2025-03-14,North,Laptops,Pro 14 Laptop,Small Business,1,1200,0
+ORD2814,2025-03-14,North,Accessories,USB-C Hub,Small Business,3,45,0.1
+ORD2026,2025-03-15,North,Accessories,Mechanical Keyboard,Consumer,3,80,0.1
+ORD2726,2025-03-15,East,Accessories,USB-C Hub,Enterprise,9,45,0.1
+ORD2174,2025-03-16,West,Monitors,27in 4K Monitor,Enterprise,2,420,0.2
+ORD2423,2025-03-16,East,Laptops,Air 13 Laptop,Consumer,3,900,0
+ORD2264,2025-03-17,South,Monitors,27in 4K Monitor,Consumer,1,420,0.1
+ORD2861,2025-03-17,South,Monitors,24in Monitor,Enterprise,6,180,0.1
+ORD2043,2025-03-18,North,Accessories,USB-C Hub,Consumer,1,45,0
+ORD2448,2025-03-18,West,Software,Office Suite,Small Business,6,130,0.15
+ORD2037,2025-03-19,East,Accessories,USB-C Hub,Consumer,8,45,0.15
+ORD2042,2025-03-19,East,Laptops,Air 13 Laptop,Small Business,3,900,0
+ORD2684,2025-03-19,North,Monitors,27in 4K Monitor,Small Business,1,420,0.1
+ORD2758,2025-03-19,West,Accessories,USB-C Hub,Consumer,1,45,0.05
+ORD3071,2025-03-20,West,Accessories,USB-C Hub,Enterprise,24,45,0.15
+ORD2103,2025-03-21,North,Software,Office Suite,Enterprise,16,130,0.2
+ORD2142,2025-03-21,East,Laptops,Pro 14 Laptop,Consumer,2,1200,0.05
+ORD2287,2025-03-21,North,Accessories,Mechanical Keyboard,Consumer,3,80,0
+ORD2922,2025-03-21,West,Accessories,Mechanical Keyboard,Consumer,2,80,0.1
+ORD2923,2025-03-21,North,Accessories,Mechanical Keyboard,Enterprise,20,80,0.1
+ORD2263,2025-03-22,East,Monitors,24in Monitor,Consumer,1,180,0.1
+ORD2283,2025-03-22,West,Accessories,USB-C Hub,Enterprise,15,45,0.1
+ORD2345,2025-03-22,East,Accessories,Wireless Mouse,Consumer,3,25,0.1
+ORD2892,2025-03-22,West,Accessories,Wireless Mouse,Enterprise,21,25,0.1
+ORD3108,2025-03-22,South,Monitors,24in Monitor,Small Business,3,180,0.15
+ORD2177,2025-03-23,North,Monitors,24in Monitor,Small Business,3,180,0
+ORD2198,2025-03-23,South,Accessories,USB-C Hub,Consumer,3,45,0
+ORD2358,2025-03-23,South,Accessories,Mechanical Keyboard,Consumer,4,80,0
+ORD2419,2025-03-23,East,Accessories,Wireless Mouse,Enterprise,8,25,0.15
+ORD2564,2025-03-23,West,Accessories,Wireless Mouse,Consumer,8,25,0.15
+ORD2736,2025-03-24,West,Accessories,Mechanical Keyboard,Consumer,3,80,0.15
+ORD2778,2025-03-24,West,Accessories,Wireless Mouse,Small Business,8,25,0
+ORD2522,2025-03-25,South,Monitors,24in Monitor,Consumer,3,180,0.05
+ORD2701,2025-03-25,West,Accessories,Mechanical Keyboard,Consumer,3,80,0.05
+ORD2161,2025-03-26,East,Monitors,24in Monitor,Consumer,2,180,0.1
+ORD2176,2025-03-26,West,Laptops,Gaming 16 Laptop,Consumer,1,1600,0
+ORD2637,2025-03-26,South,Accessories,Wireless Mouse,Consumer,4,25,0
+ORD2853,2025-03-26,West,Accessories,USB-C Hub,Consumer,7,45,0
+ORD3065,2025-03-26,South,Laptops,Air 13 Laptop,Consumer,3,900,0
+ORD2625,2025-03-27,East,Monitors,27in 4K Monitor,Consumer,2,420,0
+ORD2659,2025-03-27,North,Laptops,Gaming 16 Laptop,Enterprise,8,1600,0.2
+ORD2781,2025-03-27,West,Software,Security Suite,Consumer,5,60,0.1
+ORD2015,2025-03-28,East,Accessories,Wireless Mouse,Small Business,3,25,0.15
+ORD2282,2025-03-28,South,Monitors,24in Monitor,Consumer,1,180,0
+ORD2093,2025-03-29,East,Accessories,Mechanical Keyboard,Consumer,5,80,0.05
+ORD2560,2025-03-29,East,Software,Security Suite,Enterprise,18,60,0.15
+ORD3145,2025-03-29,South,Laptops,Gaming 16 Laptop,Enterprise,8,1600,0.1
+ORD2350,2025-03-30,South,Software,Security Suite,Consumer,5,60,0.05
+ORD2556,2025-03-30,East,Accessories,Mechanical Keyboard,Small Business,4,80,0
+ORD2677,2025-03-30,North,Accessories,USB-C Hub,Small Business,4,45,0
+ORD2707,2025-03-30,East,Monitors,24in Monitor,Small Business,1,180,0
+ORD2855,2025-03-30,North,Laptops,Pro 14 Laptop,Consumer,3,1200,0.1
+ORD2882,2025-03-30,East,Accessories,Mechanical Keyboard,Enterprise,12,80,0.1
+ORD2179,2025-03-31,East,Laptops,Gaming 16 Laptop,Consumer,3,1600,0.05
+ORD2181,2025-03-31,North,Laptops,Pro 14 Laptop,Small Business,1,1200,0
+ORD2295,2025-03-31,North,Accessories,USB-C Hub,Small Business,4,45,0.1
+ORD2438,2025-03-31,North,Accessories,Wireless Mouse,Consumer,6,25,0.05
+ORD2592,2025-03-31,East,Accessories,Wireless Mouse,Enterprise,16,25,0.15
+ORD2672,2025-03-31,West,Monitors,24in Monitor,Consumer,1,180,0.15
+ORD3104,2025-03-31,East,Software,Office Suite,Small Business,6,130,0
+ORD2366,2025-04-01,North,Monitors,27in 4K Monitor,Enterprise,5,420,0.1
+ORD3027,2025-04-03,North,Software,Security Suite,Enterprise,20,60,0.15
+ORD2738,2025-04-05,South,Monitors,27in 4K Monitor,Consumer,2,420,0.05
+ORD2872,2025-04-05,East,Accessories,Wireless Mouse,Small Business,4,25,0
+ORD2996,2025-04-05,East,Laptops,Air 13 Laptop,Consumer,1,900,0
+ORD2113,2025-04-06,West,Accessories,USB-C Hub,Consumer,3,45,0.05
+ORD2133,2025-04-06,North,Laptops,Gaming 16 Laptop,Consumer,1,1600,0.05
+ORD2545,2025-04-06,East,Accessories,USB-C Hub,Small Business,4,45,0
+ORD3059,2025-04-06,East,Accessories,Mechanical Keyboard,Consumer,3,80,0.15
+ORD2682,2025-04-07,East,Software,Office Suite,Small Business,7,130,0.05
+ORD2967,2025-04-07,West,Accessories,Mechanical Keyboard,Consumer,2,80,0
+ORD3016,2025-04-07,East,Laptops,Air 13 Laptop,Small Business,2,900,0
+ORD2022,2025-04-08,North,Laptops,Pro 14 Laptop,Consumer,3,1200,0
+ORD2387,2025-04-08,West,Accessories,Mechanical Keyboard,Enterprise,20,80,0.2
+ORD2642,2025-04-08,North,Accessories,Mechanical Keyboard,Consumer,6,80,0.1
+ORD2106,2025-04-09,South,Accessories,USB-C Hub,Consumer,5,45,0.05
+ORD2153,2025-04-09,North,Accessories,USB-C Hub,Consumer,6,45,0
+ORD2112,2025-04-10,North,Accessories,Mechanical Keyboard,Consumer,8,80,0.1
+ORD2517,2025-04-10,West,Monitors,24in Monitor,Consumer,2,180,0.05
+ORD2705,2025-04-10,West,Accessories,USB-C Hub,Consumer,4,45,0
+ORD2813,2025-04-10,North,Software,Security Suite,Consumer,8,60,0
+ORD2357,2025-04-11,South,Monitors,24in Monitor,Small Business,2,180,0
+ORD2975,2025-04-11,East,Monitors,24in Monitor,Consumer,1,180,0
+ORD2756,2025-04-12,East,Monitors,24in Monitor,Consumer,2,180,0
+ORD2786,2025-04-12,East,Software,Office Suite,Consumer,4,130,0
+ORD2884,2025-04-12,North,Laptops,Air 13 Laptop,Enterprise,10,900,0.1
+ORD3129,2025-04-12,East,Accessories,Wireless Mouse,Consumer,7,25,0
+ORD2082,2025-04-13,South,Laptops,Air 13 Laptop,Consumer,2,900,0
+ORD2216,2025-04-13,East,Laptops,Gaming 16 Laptop,Consumer,1,1600,0.15
+ORD2515,2025-04-13,East,Software,Office Suite,Consumer,8,130,0
+ORD2900,2025-04-14,North,Accessories,USB-C Hub,Consumer,3,45,0.1
+ORD3171,2025-04-14,East,Software,Office Suite,Consumer,5,130,0.05
+ORD2191,2025-04-15,North,Laptops,Gaming 16 Laptop,Consumer,3,1600,0.15
+ORD2477,2025-04-15,East,Monitors,24in Monitor,Small Business,1,180,0.15
+ORD2489,2025-04-15,South,Laptops,Air 13 Laptop,Consumer,3,900,0.05
+ORD2201,2025-04-16,South,Accessories,USB-C Hub,Small Business,7,45,0.15
+ORD2376,2025-04-16,South,Accessories,Wireless Mouse,Consumer,4,25,0
+ORD2507,2025-04-16,East,Accessories,Wireless Mouse,Small Business,1,25,0.05
+ORD3149,2025-04-16,North,Laptops,Pro 14 Laptop,Consumer,3,1200,0
+ORD2024,2025-04-17,East,Laptops,Air 13 Laptop,Enterprise,12,900,0.15
+ORD2095,2025-04-17,East,Monitors,24in Monitor,Consumer,2,180,0.05
+ORD2340,2025-04-17,East,Laptops,Pro 14 Laptop,Consumer,3,1200,0.1
+ORD2582,2025-04-17,South,Software,Office Suite,Consumer,3,130,0
+ORD2610,2025-04-17,North,Monitors,27in 4K Monitor,Consumer,3,420,0.15
+ORD2611,2025-04-17,East,Software,Office Suite,Small Business,6,130,0.15
+ORD2668,2025-04-17,East,Accessories,Wireless Mouse,Enterprise,16,25,0.2
+ORD3020,2025-04-17,East,Laptops,Pro 14 Laptop,Consumer,3,1200,0.15
+ORD3029,2025-04-17,West,Software,Office Suite,Small Business,8,130,0
+ORD2441,2025-04-18,North,Monitors,24in Monitor,Consumer,2,180,0.05
+ORD2871,2025-04-18,North,Accessories,USB-C Hub,Enterprise,9,45,0.15
+ORD3175,2025-04-18,East,Accessories,Mechanical Keyboard,Consumer,1,80,0
+ORD2269,2025-04-19,North,Laptops,Gaming 16 Laptop,Consumer,3,1600,0.1
+ORD2654,2025-04-19,East,Accessories,Mechanical Keyboard,Consumer,8,80,0
+ORD3002,2025-04-19,South,Accessories,Mechanical Keyboard,Consumer,3,80,0.05
+ORD3052,2025-04-19,North,Accessories,Mechanical Keyboard,Consumer,4,80,0
+ORD2237,2025-04-20,East,Accessories,Mechanical Keyboard,Consumer,6,80,0
+ORD2392,2025-04-21,East,Accessories,Wireless Mouse,Enterprise,6,25,0.2
+ORD2546,2025-04-21,East,Laptops,Pro 14 Laptop,Consumer,2,1200,0
+ORD2686,2025-04-21,North,Accessories,Wireless Mouse,Small Business,7,25,0.1
+ORD2775,2025-04-21,East,Accessories,USB-C Hub,Consumer,5,45,0
+ORD2981,2025-04-21,North,Monitors,27in 4K Monitor,Enterprise,4,420,0.1
+ORD3039,2025-04-21,North,Monitors,27in 4K Monitor,Small Business,3,420,0
+ORD3094,2025-04-21,West,Accessories,Mechanical Keyboard,Consumer,1,80,0
+ORD2069,2025-04-22,South,Laptops,Air 13 Laptop,Consumer,2,900,0.1
+ORD2737,2025-04-22,South,Laptops,Gaming 16 Laptop,Consumer,3,1600,0
+ORD3085,2025-04-22,West,Laptops,Pro 14 Laptop,Small Business,3,1200,0
+ORD2221,2025-04-23,West,Software,Security Suite,Consumer,3,60,0
+ORD2368,2025-04-23,East,Laptops,Pro 14 Laptop,Small Business,2,1200,0
+ORD2990,2025-04-23,South,Monitors,27in 4K Monitor,Small Business,2,420,0.1
+ORD2151,2025-04-24,East,Accessories,Wireless Mouse,Enterprise,9,25,0.1
+ORD2278,2025-04-24,North,Software,Security Suite,Consumer,1,60,0
+ORD2401,2025-04-24,East,Accessories,Wireless Mouse,Consumer,6,25,0.1
+ORD2506,2025-04-24,East,Monitors,27in 4K Monitor,Enterprise,9,420,0.1
+ORD2723,2025-04-24,West,Accessories,Wireless Mouse,Consumer,7,25,0
+ORD3000,2025-04-24,South,Accessories,Wireless Mouse,Small Business,5,25,0
+ORD2029,2025-04-25,East,Monitors,27in 4K Monitor,Small Business,3,420,0
+ORD2172,2025-04-25,South,Accessories,Wireless Mouse,Consumer,8,25,0
+ORD2465,2025-04-25,East,Accessories,Wireless Mouse,Consumer,5,25,0
+ORD2475,2025-04-25,West,Monitors,27in 4K Monitor,Enterprise,8,420,0.2
+ORD2508,2025-04-25,East,Accessories,Mechanical Keyboard,Small Business,3,80,0
+ORD2777,2025-04-25,East,Monitors,27in 4K Monitor,Consumer,1,420,0
+ORD2886,2025-04-25,West,Laptops,Gaming 16 Laptop,Consumer,3,1600,0.05
+ORD2312,2025-04-26,North,Software,Security Suite,Small Business,1,60,0
+ORD2655,2025-04-26,West,Monitors,24in Monitor,Consumer,2,180,0.05
+ORD2370,2025-04-27,East,Monitors,27in 4K Monitor,Enterprise,12,420,0.1
+ORD2393,2025-04-27,North,Accessories,Mechanical Keyboard,Consumer,1,80,0.05
+ORD2516,2025-04-27,East,Accessories,USB-C Hub,Small Business,1,45,0
+ORD2709,2025-04-27,West,Monitors,27in 4K Monitor,Enterprise,8,420,0.2
+ORD2716,2025-04-27,South,Accessories,Mechanical Keyboard,Small Business,4,80,0.05
+ORD2224,2025-04-28,South,Accessories,Mechanical Keyboard,Enterprise,15,80,0.1
+ORD2294,2025-04-28,East,Laptops,Pro 14 Laptop,Enterprise,15,1200,0.15
+ORD2911,2025-04-28,South,Accessories,USB-C Hub,Consumer,5,45,0
+ORD2956,2025-04-28,West,Laptops,Air 13 Laptop,Consumer,1,900,0.05
+ORD2331,2025-04-29,North,Software,Security Suite,Enterprise,16,60,0.1
+ORD2539,2025-04-29,North,Accessories,USB-C Hub,Consumer,8,45,0.1
+ORD2708,2025-04-29,East,Laptops,Air 13 Laptop,Small Business,1,900,0
+ORD2937,2025-04-29,West,Monitors,27in 4K Monitor,Consumer,2,420,0.15
+ORD3155,2025-04-29,South,Accessories,USB-C Hub,Small Business,8,45,0.05
+ORD2202,2025-04-30,West,Laptops,Gaming 16 Laptop,Small Business,3,1600,0.15
+ORD2262,2025-04-30,West,Accessories,Wireless Mouse,Consumer,5,25,0.05
+ORD2428,2025-05-01,West,Laptops,Pro 14 Laptop,Consumer,3,1200,0.05
+ORD3180,2025-05-01,North,Laptops,Pro 14 Laptop,Small Business,3,1200,0
+ORD2347,2025-05-02,South,Laptops,Air 13 Laptop,Small Business,3,900,0
+ORD2692,2025-05-02,North,Software,Office Suite,Consumer,4,130,0
+ORD2030,2025-05-03,West,Monitors,24in Monitor,Consumer,2,180,0
+ORD2391,2025-05-03,North,Laptops,Gaming 16 Laptop,Enterprise,15,1600,0.1
+ORD2412,2025-05-03,South,Monitors,27in 4K Monitor,Small Business,1,420,0.1
+ORD2602,2025-05-03,East,Accessories,Mechanical Keyboard,Small Business,2,80,0.05
+ORD2802,2025-05-03,West,Accessories,Wireless Mouse,Consumer,5,25,0
+ORD2809,2025-05-03,West,Laptops,Pro 14 Laptop,Small Business,1,1200,0
+ORD3134,2025-05-03,South,Laptops,Air 13 Laptop,Small Business,1,900,0.05
+ORD2003,2025-05-04,North,Accessories,USB-C Hub,Consumer,4,45,0.15
+ORD2842,2025-05-04,South,Laptops,Gaming 16 Laptop,Enterprise,10,1600,0.2
+ORD2067,2025-05-05,East,Laptops,Pro 14 Laptop,Consumer,2,1200,0
+ORD2317,2025-05-05,East,Monitors,27in 4K Monitor,Enterprise,9,420,0.2
+ORD2449,2025-05-05,South,Software,Office Suite,Small Business,6,130,0.05
+ORD2568,2025-05-05,West,Software,Office Suite,Small Business,7,130,0.15
+ORD2388,2025-05-06,North,Monitors,24in Monitor,Small Business,1,180,0
+ORD3005,2025-05-06,West,Accessories,Wireless Mouse,Consumer,4,25,0
+ORD2016,2025-05-07,South,Software,Security Suite,Consumer,8,60,0.05
+ORD2108,2025-05-07,North,Accessories,USB-C Hub,Consumer,1,45,0
+ORD2912,2025-05-07,South,Software,Security Suite,Small Business,4,60,0.05
+ORD3177,2025-05-07,East,Software,Security Suite,Consumer,6,60,0.05
+ORD2125,2025-05-09,West,Monitors,24in Monitor,Enterprise,2,180,0.2
+ORD2134,2025-05-09,West,Accessories,Wireless Mouse,Small Business,2,25,0.15
+ORD2239,2025-05-09,East,Monitors,27in 4K Monitor,Consumer,2,420,0.05
+ORD2885,2025-05-09,North,Software,Office Suite,Consumer,7,130,0
+ORD2979,2025-05-09,South,Software,Security Suite,Consumer,8,60,0.1
+ORD3003,2025-05-09,North,Software,Security Suite,Consumer,1,60,0
+ORD2050,2025-05-10,West,Software,Office Suite,Small Business,2,130,0.05
+ORD2162,2025-05-10,North,Software,Security Suite,Enterprise,24,60,0.15
+ORD2404,2025-05-10,East,Laptops,Gaming 16 Laptop,Consumer,2,1600,0
+ORD2712,2025-05-10,East,Accessories,Mechanical Keyboard,Enterprise,9,80,0.2
+ORD2883,2025-05-10,East,Monitors,24in Monitor,Consumer,3,180,0
+ORD2926,2025-05-10,North,Accessories,Mechanical Keyboard,Small Business,2,80,0
+ORD2630,2025-05-11,South,Accessories,USB-C Hub,Consumer,2,45,0.05
+ORD2706,2025-05-11,East,Monitors,24in Monitor,Enterprise,12,180,0.15
+ORD2875,2025-05-11,West,Laptops,Gaming 16 Laptop,Small Business,3,1600,0
+ORD3068,2025-05-11,East,Laptops,Air 13 Laptop,Consumer,2,900,0
+ORD2122,2025-05-12,North,Laptops,Gaming 16 Laptop,Consumer,2,1600,0
+ORD2525,2025-05-12,South,Laptops,Air 13 Laptop,Small Business,1,900,0
+ORD2769,2025-05-12,North,Accessories,Mechanical Keyboard,Consumer,8,80,0.15
+ORD3096,2025-05-12,West,Monitors,27in 4K Monitor,Consumer,2,420,0
+ORD3170,2025-05-12,West,Software,Office Suite,Consumer,3,130,0.15
+ORD3194,2025-05-12,North,Laptops,Pro 14 Laptop,Consumer,2,1200,0
+ORD2056,2025-05-13,South,Accessories,USB-C Hub,Small Business,6,45,0
+ORD2268,2025-05-13,West,Accessories,Mechanical Keyboard,Small Business,4,80,0
+ORD2279,2025-05-13,West,Monitors,27in 4K Monitor,Consumer,1,420,0
+ORD2703,2025-05-13,West,Software,Security Suite,Consumer,3,60,0.1
+ORD2774,2025-05-13,West,Laptops,Air 13 Laptop,Consumer,1,900,0
+ORD2915,2025-05-13,East,Software,Security Suite,Consumer,2,60,0
+ORD2184,2025-05-14,West,Monitors,24in Monitor,Enterprise,12,180,0.1
+ORD2290,2025-05-14,West,Software,Office Suite,Consumer,7,130,0
+ORD2624,2025-05-14,South,Laptops,Pro 14 Laptop,Small Business,3,1200,0.15
+ORD3146,2025-05-14,South,Laptops,Air 13 Laptop,Consumer,2,900,0.05
+ORD3193,2025-05-14,South,Accessories,Mechanical Keyboard,Enterprise,8,80,0.1
+ORD2068,2025-05-15,South,Accessories,USB-C Hub,Consumer,1,45,0
+ORD2681,2025-05-15,North,Software,Security Suite,Consumer,8,60,0
+ORD2949,2025-05-15,North,Accessories,Wireless Mouse,Small Business,6,25,0.1
+ORD3046,2025-05-15,East,Laptops,Gaming 16 Laptop,Consumer,1,1600,0.05
+ORD2076,2025-05-16,North,Monitors,24in Monitor,Small Business,1,180,0.15
+ORD2183,2025-05-16,South,Software,Office Suite,Consumer,1,130,0
+ORD3135,2025-05-16,West,Accessories,Mechanical Keyboard,Consumer,4,80,0.05
+ORD2924,2025-05-17,North,Software,Security Suite,Consumer,8,60,0
+ORD3045,2025-05-17,North,Accessories,Mechanical Keyboard,Consumer,3,80,0
+ORD2468,2025-05-18,South,Accessories,Mechanical Keyboard,Consumer,3,80,0.05
+ORD2764,2025-05-18,West,Laptops,Gaming 16 Laptop,Small Business,1,1600,0.1
+ORD3031,2025-05-18,East,Accessories,Mechanical Keyboard,Small Business,3,80,0
+ORD2100,2025-05-19,West,Accessories,USB-C Hub,Consumer,5,45,0
+ORD2321,2025-05-19,South,Software,Security Suite,Consumer,1,60,0
+ORD2055,2025-05-20,North,Monitors,27in 4K Monitor,Small Business,2,420,0.15
+ORD2733,2025-05-20,West,Accessories,USB-C Hub,Consumer,1,45,0.05
+ORD2580,2025-05-21,East,Software,Office Suite,Consumer,8,130,0
+ORD2766,2025-05-21,West,Software,Security Suite,Enterprise,3,60,0.15
+ORD2932,2025-05-21,West,Monitors,27in 4K Monitor,Consumer,2,420,0.1
+ORD2057,2025-05-23,North,Monitors,27in 4K Monitor,Enterprise,4,420,0.2
+ORD2107,2025-05-23,West,Monitors,24in Monitor,Consumer,1,180,0.1
+ORD2865,2025-05-23,South,Monitors,24in Monitor,Enterprise,8,180,0.2
+ORD2118,2025-05-24,North,Accessories,Wireless Mouse,Small Business,4,25,0.05
+ORD2132,2025-05-24,East,Accessories,USB-C Hub,Consumer,8,45,0
+ORD2225,2025-05-24,South,Monitors,27in 4K Monitor,Consumer,2,420,0.1
+ORD2272,2025-05-24,East,Laptops,Pro 14 Laptop,Consumer,3,1200,0.05
+ORD2833,2025-05-24,North,Monitors,24in Monitor,Consumer,1,180,0
+ORD3053,2025-05-24,West,Monitors,24in Monitor,Small Business,3,180,0.15
+ORD2874,2025-05-25,South,Accessories,Wireless Mouse,Consumer,1,25,0
+ORD2961,2025-05-25,West,Monitors,24in Monitor,Consumer,1,180,0
+ORD3161,2025-05-25,North,Monitors,27in 4K Monitor,Small Business,2,420,0.1
+ORD2014,2025-05-26,East,Software,Security Suite,Consumer,8,60,0
+ORD2143,2025-05-26,East,Accessories,Wireless Mouse,Consumer,6,25,0.05
+ORD2785,2025-05-26,South,Accessories,USB-C Hub,Small Business,8,45,0.15
+ORD3089,2025-05-27,South,Laptops,Gaming 16 Laptop,Consumer,3,1600,0.1
+ORD2192,2025-05-28,East,Laptops,Gaming 16 Laptop,Consumer,2,1600,0
+ORD2196,2025-05-28,North,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD2704,2025-05-28,East,Accessories,Wireless Mouse,Small Business,3,25,0.15
+ORD2972,2025-05-28,South,Monitors,27in 4K Monitor,Enterprise,15,420,0.2
+ORD2385,2025-05-29,North,Laptops,Pro 14 Laptop,Consumer,2,1200,0
+ORD2688,2025-05-29,North,Monitors,27in 4K Monitor,Small Business,1,420,0
+ORD2503,2025-05-30,North,Laptops,Gaming 16 Laptop,Small Business,2,1600,0.15
+ORD2673,2025-05-30,West,Accessories,USB-C Hub,Consumer,4,45,0
+ORD3173,2025-05-30,East,Laptops,Gaming 16 Laptop,Consumer,1,1600,0.15
+ORD2617,2025-05-31,South,Monitors,27in 4K Monitor,Small Business,2,420,0
+ORD2787,2025-05-31,West,Accessories,USB-C Hub,Consumer,1,45,0
+ORD2838,2025-05-31,North,Monitors,24in Monitor,Consumer,3,180,0.1
+ORD2683,2025-06-01,East,Accessories,Wireless Mouse,Enterprise,4,25,0.2
+ORD2773,2025-06-01,North,Software,Office Suite,Consumer,7,130,0
+ORD2997,2025-06-01,South,Monitors,24in Monitor,Consumer,3,180,0
+ORD2028,2025-06-02,West,Software,Security Suite,Small Business,3,60,0
+ORD2208,2025-06-02,South,Laptops,Gaming 16 Laptop,Enterprise,6,1600,0.15
+ORD2364,2025-06-02,North,Monitors,24in Monitor,Consumer,1,180,0.15
+ORD3057,2025-06-02,East,Monitors,27in 4K Monitor,Consumer,2,420,0.1
+ORD2455,2025-06-03,South,Accessories,Mechanical Keyboard,Enterprise,12,80,0.15
+ORD2538,2025-06-03,East,Accessories,USB-C Hub,Enterprise,4,45,0.15
+ORD2770,2025-06-03,North,Monitors,27in 4K Monitor,Small Business,1,420,0.1
+ORD2674,2025-06-04,East,Laptops,Pro 14 Laptop,Small Business,3,1200,0.1
+ORD2983,2025-06-04,South,Laptops,Air 13 Laptop,Small Business,1,900,0
+ORD3136,2025-06-04,West,Accessories,USB-C Hub,Small Business,6,45,0.15
+ORD2126,2025-06-05,West,Monitors,24in Monitor,Consumer,2,180,0.05
+ORD2369,2025-06-05,North,Monitors,27in 4K Monitor,Small Business,1,420,0.1
+ORD2523,2025-06-05,North,Laptops,Pro 14 Laptop,Consumer,2,1200,0
+ORD2652,2025-06-05,East,Accessories,Wireless Mouse,Consumer,3,25,0
+ORD2061,2025-06-06,East,Laptops,Air 13 Laptop,Small Business,1,900,0
+ORD2552,2025-06-06,East,Accessories,Mechanical Keyboard,Enterprise,5,80,0.15
+ORD2691,2025-06-06,North,Accessories,Wireless Mouse,Consumer,6,25,0.1
+ORD3074,2025-06-06,East,Monitors,27in 4K Monitor,Consumer,3,420,0
+ORD2296,2025-06-07,North,Laptops,Gaming 16 Laptop,Small Business,3,1600,0
+ORD2342,2025-06-07,East,Accessories,Mechanical Keyboard,Consumer,2,80,0.1
+ORD2430,2025-06-07,North,Accessories,USB-C Hub,Enterprise,12,45,0.1
+ORD2261,2025-06-08,East,Software,Office Suite,Consumer,7,130,0.1
+ORD2319,2025-06-08,North,Accessories,Wireless Mouse,Small Business,7,25,0.1
+ORD2384,2025-06-08,South,Laptops,Air 13 Laptop,Consumer,3,900,0
+ORD2561,2025-06-08,West,Accessories,USB-C Hub,Consumer,8,45,0.05
+ORD2578,2025-06-08,North,Monitors,24in Monitor,Consumer,3,180,0.1
+ORD2613,2025-06-08,East,Laptops,Gaming 16 Laptop,Small Business,2,1600,0
+ORD2798,2025-06-08,East,Accessories,USB-C Hub,Consumer,8,45,0.1
+ORD2554,2025-06-09,East,Software,Security Suite,Consumer,6,60,0.05
+ORD2689,2025-06-09,West,Software,Office Suite,Consumer,4,130,0.05
+ORD2694,2025-06-09,West,Laptops,Pro 14 Laptop,Small Business,2,1200,0.05
+ORD2921,2025-06-09,East,Software,Office Suite,Enterprise,9,130,0.1
+ORD2498,2025-06-10,South,Monitors,27in 4K Monitor,Small Business,3,420,0.05
+ORD2863,2025-06-10,West,Accessories,Wireless Mouse,Consumer,6,25,0
+ORD2907,2025-06-10,West,Laptops,Gaming 16 Laptop,Enterprise,15,1600,0.15
+ORD3122,2025-06-10,East,Monitors,27in 4K Monitor,Consumer,2,420,0
+ORD2150,2025-06-11,North,Software,Security Suite,Consumer,3,60,0.15
+ORD2878,2025-06-12,North,Software,Security Suite,Consumer,2,60,0
+ORD2933,2025-06-12,West,Monitors,24in Monitor,Enterprise,3,180,0.1
+ORD3014,2025-06-12,South,Laptops,Pro 14 Laptop,Small Business,1,1200,0
+ORD2097,2025-06-13,North,Accessories,USB-C Hub,Consumer,1,45,0.15
+ORD2548,2025-06-13,West,Accessories,USB-C Hub,Consumer,3,45,0.05
+ORD2594,2025-06-13,East,Monitors,24in Monitor,Enterprise,12,180,0.2
+ORD3143,2025-06-13,North,Accessories,Wireless Mouse,Small Business,7,25,0.1
+ORD2363,2025-06-14,North,Software,Office Suite,Small Business,6,130,0.1
+ORD2437,2025-06-14,South,Monitors,27in 4K Monitor,Consumer,3,420,0
+ORD2839,2025-06-14,North,Accessories,USB-C Hub,Small Business,2,45,0.1
+ORD2854,2025-06-14,East,Monitors,27in 4K Monitor,Small Business,1,420,0.1
+ORD2948,2025-06-14,East,Monitors,24in Monitor,Consumer,3,180,0
+ORD2001,2025-06-15,West,Accessories,Wireless Mouse,Consumer,2,25,0
+ORD2746,2025-06-15,West,Accessories,Mechanical Keyboard,Consumer,1,80,0
+ORD3034,2025-06-15,East,Accessories,Mechanical Keyboard,Consumer,2,80,0
+ORD3036,2025-06-15,West,Software,Office Suite,Enterprise,20,130,0.15
+ORD3178,2025-06-15,East,Monitors,24in Monitor,Consumer,2,180,0
+ORD2618,2025-06-16,South,Laptops,Pro 14 Laptop,Enterprise,15,1200,0.2
+ORD2619,2025-06-16,South,Accessories,Mechanical Keyboard,Small Business,6,80,0
+ORD2805,2025-06-16,West,Laptops,Gaming 16 Laptop,Consumer,1,1600,0.1
+ORD2140,2025-06-17,South,Accessories,USB-C Hub,Consumer,4,45,0
+ORD2165,2025-06-17,West,Laptops,Air 13 Laptop,Consumer,3,900,0
+ORD2206,2025-06-17,East,Accessories,Wireless Mouse,Consumer,4,25,0
+ORD2755,2025-06-17,East,Accessories,Wireless Mouse,Consumer,2,25,0
+ORD2116,2025-06-18,North,Monitors,27in 4K Monitor,Consumer,3,420,0.15
+ORD2087,2025-06-19,North,Monitors,27in 4K Monitor,Consumer,1,420,0.15
+ORD2236,2025-06-19,West,Laptops,Air 13 Laptop,Consumer,1,900,0
+ORD2386,2025-06-19,West,Accessories,Wireless Mouse,Small Business,7,25,0.05
+ORD2803,2025-06-19,East,Accessories,Wireless Mouse,Consumer,5,25,0
+ORD2240,2025-06-20,East,Accessories,USB-C Hub,Consumer,4,45,0.15
+ORD2354,2025-06-21,East,Accessories,Mechanical Keyboard,Small Business,2,80,0.05
+ORD2988,2025-06-21,South,Accessories,Mechanical Keyboard,Consumer,8,80,0.15
+ORD2324,2025-06-22,East,Laptops,Pro 14 Laptop,Small Business,2,1200,0.1
+ORD2713,2025-06-22,East,Laptops,Pro 14 Laptop,Enterprise,2,1200,0.2
+ORD2053,2025-06-23,East,Accessories,Wireless Mouse,Consumer,5,25,0.1
+ORD2690,2025-06-23,West,Monitors,27in 4K Monitor,Consumer,3,420,0.15
+ORD2851,2025-06-23,North,Laptops,Air 13 Laptop,Consumer,1,900,0
+ORD3092,2025-06-23,South,Monitors,27in 4K Monitor,Consumer,1,420,0.1
+ORD3160,2025-06-23,South,Laptops,Pro 14 Laptop,Small Business,1,1200,0
+ORD2292,2025-06-24,East,Accessories,USB-C Hub,Consumer,6,45,0.05
+ORD2501,2025-06-24,North,Software,Office Suite,Small Business,1,130,0.1
+ORD2699,2025-06-24,South,Laptops,Air 13 Laptop,Small Business,3,900,0.15
+ORD2715,2025-06-24,South,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD2830,2025-06-24,South,Laptops,Gaming 16 Laptop,Small Business,2,1600,0
+ORD3087,2025-06-24,North,Accessories,Wireless Mouse,Consumer,7,25,0
+ORD2339,2025-06-25,West,Software,Security Suite,Small Business,5,60,0.1
+ORD2631,2025-06-25,South,Laptops,Air 13 Laptop,Enterprise,2,900,0.1
+ORD3102,2025-06-25,North,Accessories,USB-C Hub,Consumer,4,45,0
+ORD2032,2025-06-26,South,Software,Security Suite,Enterprise,12,60,0.1
+ORD2188,2025-06-26,West,Monitors,24in Monitor,Consumer,3,180,0.15
+ORD2442,2025-06-26,East,Accessories,USB-C Hub,Consumer,6,45,0
+ORD2533,2025-06-26,West,Laptops,Pro 14 Laptop,Small Business,3,1200,0
+ORD2062,2025-06-27,West,Software,Office Suite,Consumer,4,130,0.1
+ORD2195,2025-06-27,East,Laptops,Gaming 16 Laptop,Consumer,1,1600,0.1
+ORD2559,2025-06-27,West,Laptops,Pro 14 Laptop,Consumer,3,1200,0.1
+ORD2951,2025-06-27,North,Accessories,USB-C Hub,Enterprise,20,45,0.1
+ORD2965,2025-06-27,West,Accessories,USB-C Hub,Enterprise,14,45,0.15
+ORD2986,2025-06-27,East,Laptops,Gaming 16 Laptop,Small Business,2,1600,0.1
+ORD2197,2025-06-28,East,Accessories,Wireless Mouse,Enterprise,24,25,0.2
+ORD2348,2025-06-28,North,Accessories,Wireless Mouse,Consumer,7,25,0.1
+ORD3038,2025-06-28,East,Software,Security Suite,Enterprise,5,60,0.2
+ORD2038,2025-06-29,North,Accessories,Wireless Mouse,Consumer,2,25,0.1
+ORD2305,2025-06-29,West,Monitors,24in Monitor,Consumer,2,180,0.05
+ORD2355,2025-06-29,East,Accessories,Mechanical Keyboard,Consumer,4,80,0.05
+ORD2571,2025-06-29,West,Monitors,24in Monitor,Small Business,3,180,0.05
+ORD2632,2025-06-29,East,Accessories,Wireless Mouse,Enterprise,4,25,0.1
+ORD2413,2025-06-30,North,Accessories,USB-C Hub,Consumer,4,45,0
+ORD2550,2025-06-30,East,Software,Security Suite,Consumer,5,60,0.15
+ORD2710,2025-06-30,South,Accessories,Wireless Mouse,Consumer,7,25,0.15
+ORD2740,2025-06-30,East,Software,Security Suite,Consumer,7,60,0
+ORD2741,2025-06-30,East,Monitors,24in Monitor,Consumer,3,180,0.1
+ORD3200,2025-06-30,South,Accessories,Mechanical Keyboard,Consumer,6,80,0
+ORD2041,2025-07-01,West,Monitors,27in 4K Monitor,Enterprise,9,420,0.2
+ORD2323,2025-07-01,East,Laptops,Pro 14 Laptop,Enterprise,9,1200,0.15
+ORD2414,2025-07-01,North,Accessories,USB-C Hub,Consumer,1,45,0.05
+ORD2544,2025-07-01,South,Accessories,Wireless Mouse,Consumer,2,25,0
+ORD2591,2025-07-01,East,Accessories,Mechanical Keyboard,Enterprise,10,80,0.1
+ORD2820,2025-07-01,North,Accessories,USB-C Hub,Consumer,8,45,0.15
+ORD2119,2025-07-02,East,Accessories,Mechanical Keyboard,Consumer,8,80,0
+ORD2424,2025-07-02,East,Accessories,Wireless Mouse,Enterprise,2,25,0.1
+ORD2800,2025-07-02,North,Laptops,Air 13 Laptop,Small Business,2,900,0
+ORD2991,2025-07-02,West,Software,Security Suite,Consumer,1,60,0.1
+ORD3073,2025-07-02,East,Accessories,Mechanical Keyboard,Consumer,3,80,0
+ORD3195,2025-07-02,South,Laptops,Air 13 Laptop,Enterprise,6,900,0.15
+ORD2270,2025-07-03,South,Accessories,Wireless Mouse,Consumer,8,25,0
+ORD2849,2025-07-03,West,Accessories,USB-C Hub,Small Business,5,45,0
+ORD2383,2025-07-04,East,Laptops,Air 13 Laptop,Consumer,1,900,0.15
+ORD2457,2025-07-04,North,Monitors,27in 4K Monitor,Consumer,1,420,0
+ORD2653,2025-07-04,West,Accessories,Mechanical Keyboard,Consumer,8,80,0.15
+ORD2827,2025-07-04,North,Accessories,USB-C Hub,Consumer,4,45,0.05
+ORD2829,2025-07-04,South,Accessories,USB-C Hub,Small Business,5,45,0
+ORD2127,2025-07-05,West,Accessories,USB-C Hub,Consumer,3,45,0
+ORD2547,2025-07-05,North,Accessories,USB-C Hub,Enterprise,28,45,0.15
+ORD2553,2025-07-06,East,Laptops,Gaming 16 Laptop,Consumer,2,1600,0.05
+ORD2795,2025-07-06,West,Laptops,Pro 14 Laptop,Enterprise,10,1200,0.1
+ORD2299,2025-07-07,North,Monitors,24in Monitor,Consumer,2,180,0.1
+ORD2411,2025-07-07,East,Accessories,USB-C Hub,Small Business,5,45,0
+ORD2665,2025-07-07,West,Accessories,Wireless Mouse,Small Business,1,25,0.1
+ORD2389,2025-07-08,North,Accessories,USB-C Hub,Consumer,5,45,0.15
+ORD2400,2025-07-08,East,Monitors,27in 4K Monitor,Enterprise,6,420,0.1
+ORD2782,2025-07-08,North,Accessories,USB-C Hub,Consumer,6,45,0
+ORD2783,2025-07-08,South,Laptops,Pro 14 Laptop,Consumer,2,1200,0
+ORD2891,2025-07-08,West,Accessories,Wireless Mouse,Consumer,8,25,0.15
+ORD3191,2025-07-08,East,Accessories,Mechanical Keyboard,Enterprise,21,80,0.1
+ORD2020,2025-07-09,East,Accessories,Wireless Mouse,Small Business,1,25,0.05
+ORD2110,2025-07-09,North,Laptops,Air 13 Laptop,Small Business,2,900,0.15
+ORD2636,2025-07-09,West,Accessories,Mechanical Keyboard,Consumer,2,80,0
+ORD2831,2025-07-09,North,Software,Office Suite,Small Business,6,130,0.05
+ORD3110,2025-07-09,West,Laptops,Gaming 16 Laptop,Small Business,2,1600,0.05
+ORD2120,2025-07-10,East,Accessories,Mechanical Keyboard,Consumer,8,80,0
+ORD2137,2025-07-10,East,Laptops,Gaming 16 Laptop,Consumer,3,1600,0
+ORD2164,2025-07-10,North,Laptops,Pro 14 Laptop,Small Business,2,1200,0.15
+ORD2409,2025-07-10,North,Monitors,24in Monitor,Consumer,1,180,0.15
+ORD2486,2025-07-10,West,Monitors,27in 4K Monitor,Consumer,3,420,0
+ORD2796,2025-07-10,East,Accessories,Mechanical Keyboard,Enterprise,24,80,0.2
+ORD2822,2025-07-11,South,Accessories,Wireless Mouse,Small Business,3,25,0.1
+ORD2974,2025-07-11,West,Software,Security Suite,Small Business,8,60,0.05
+ORD2075,2025-07-12,West,Accessories,USB-C Hub,Consumer,4,45,0.05
+ORD2452,2025-07-12,West,Accessories,Wireless Mouse,Consumer,1,25,0
+ORD2976,2025-07-12,North,Accessories,USB-C Hub,Enterprise,40,45,0.15
+ORD2117,2025-07-13,West,Software,Security Suite,Consumer,1,60,0
+ORD3111,2025-07-13,East,Accessories,Mechanical Keyboard,Consumer,8,80,0
+ORD2353,2025-07-14,North,Software,Security Suite,Consumer,6,60,0
+ORD2473,2025-07-14,North,Accessories,USB-C Hub,Enterprise,12,45,0.15
+ORD2541,2025-07-14,South,Laptops,Gaming 16 Laptop,Small Business,2,1600,0.15
+ORD2724,2025-07-14,East,Laptops,Air 13 Laptop,Consumer,2,900,0
+ORD2836,2025-07-14,West,Monitors,24in Monitor,Small Business,2,180,0
+ORD2898,2025-07-14,West,Accessories,USB-C Hub,Small Business,7,45,0.05
+ORD3139,2025-07-15,West,Accessories,Mechanical Keyboard,Small Business,6,80,0
+ORD2149,2025-07-16,East,Monitors,24in Monitor,Consumer,1,180,0.05
+ORD2634,2025-07-16,North,Laptops,Gaming 16 Laptop,Consumer,1,1600,0
+ORD2638,2025-07-16,West,Accessories,Mechanical Keyboard,Consumer,1,80,0
+ORD2941,2025-07-16,East,Accessories,Wireless Mouse,Consumer,7,25,0
+ORD2284,2025-07-17,West,Accessories,Mechanical Keyboard,Enterprise,18,80,0.15
+ORD2318,2025-07-17,North,Monitors,27in 4K Monitor,Enterprise,10,420,0.15
+ORD2469,2025-07-17,West,Monitors,24in Monitor,Consumer,3,180,0
+ORD2784,2025-07-17,East,Laptops,Pro 14 Laptop,Consumer,2,1200,0
+ORD3131,2025-07-18,East,Accessories,USB-C Hub,Consumer,2,45,0
+ORD2154,2025-07-19,East,Accessories,USB-C Hub,Small Business,7,45,0
+ORD2185,2025-07-19,South,Accessories,USB-C Hub,Enterprise,40,45,0.2
+ORD2595,2025-07-19,North,Accessories,Wireless Mouse,Enterprise,16,25,0.2
+ORD2977,2025-07-19,North,Laptops,Gaming 16 Laptop,Consumer,3,1600,0.05
+ORD3120,2025-07-19,West,Monitors,27in 4K Monitor,Consumer,1,420,0.15
+ORD2102,2025-07-20,West,Software,Security Suite,Enterprise,8,60,0.1
+ORD2511,2025-07-20,West,Accessories,Wireless Mouse,Small Business,4,25,0.15
+ORD2757,2025-07-20,South,Accessories,Mechanical Keyboard,Enterprise,9,80,0.1
+ORD2917,2025-07-20,South,Accessories,Mechanical Keyboard,Small Business,5,80,0.05
+ORD3033,2025-07-20,North,Accessories,Mechanical Keyboard,Enterprise,10,80,0.1
+ORD3128,2025-07-20,West,Laptops,Air 13 Laptop,Small Business,3,900,0.05
+ORD2064,2025-07-21,West,Accessories,Wireless Mouse,Enterprise,18,25,0.2
+ORD2071,2025-07-21,North,Accessories,Wireless Mouse,Consumer,3,25,0.15
+ORD2115,2025-07-21,South,Monitors,27in 4K Monitor,Small Business,1,420,0
+ORD2167,2025-07-21,East,Accessories,Mechanical Keyboard,Enterprise,12,80,0.15
+ORD2570,2025-07-21,West,Monitors,27in 4K Monitor,Consumer,2,420,0
+ORD2111,2025-07-22,North,Monitors,24in Monitor,Consumer,1,180,0
+ORD2320,2025-07-22,North,Accessories,Wireless Mouse,Consumer,6,25,0.05
+ORD2566,2025-07-22,East,Accessories,USB-C Hub,Consumer,8,45,0
+ORD2327,2025-07-23,West,Accessories,Mechanical Keyboard,Enterprise,10,80,0.15
+ORD2492,2025-07-23,East,Accessories,Wireless Mouse,Small Business,4,25,0.05
+ORD3011,2025-07-23,North,Monitors,24in Monitor,Enterprise,6,180,0.1
+ORD3082,2025-07-23,South,Software,Security Suite,Consumer,2,60,0.05
+ORD2152,2025-07-24,West,Laptops,Air 13 Laptop,Consumer,1,900,0.15
+ORD2213,2025-07-24,East,Accessories,Mechanical Keyboard,Enterprise,40,80,0.1
+ORD2243,2025-07-24,South,Laptops,Pro 14 Laptop,Enterprise,4,1200,0.2
+ORD2352,2025-07-24,West,Accessories,Wireless Mouse,Consumer,3,25,0
+ORD2365,2025-07-24,South,Accessories,Mechanical Keyboard,Small Business,3,80,0
+ORD2434,2025-07-24,South,Software,Security Suite,Enterprise,6,60,0.1
+ORD3190,2025-07-24,South,Software,Office Suite,Consumer,8,130,0
+ORD2367,2025-07-25,South,Accessories,Wireless Mouse,Consumer,5,25,0.1
+ORD2446,2025-07-25,East,Laptops,Pro 14 Laptop,Small Business,1,1200,0
+ORD2962,2025-07-25,West,Laptops,Pro 14 Laptop,Enterprise,2,1200,0.2
+ORD2963,2025-07-25,North,Accessories,USB-C Hub,Consumer,7,45,0.15
+ORD2052,2025-07-26,South,Laptops,Air 13 Laptop,Consumer,2,900,0
+ORD2587,2025-07-26,North,Monitors,24in Monitor,Small Business,3,180,0
+ORD2145,2025-07-27,North,Laptops,Pro 14 Laptop,Consumer,1,1200,0.05
+ORD2427,2025-07-27,South,Monitors,27in 4K Monitor,Enterprise,8,420,0.1
+ORD2429,2025-07-27,South,Accessories,Mechanical Keyboard,Enterprise,6,80,0.15
+ORD2808,2025-07-27,North,Monitors,27in 4K Monitor,Consumer,2,420,0
+ORD2128,2025-07-28,North,Laptops,Gaming 16 Laptop,Small Business,1,1600,0.05
+ORD2487,2025-07-28,South,Accessories,Mechanical Keyboard,Consumer,7,80,0.1
+ORD2810,2025-07-28,North,Monitors,27in 4K Monitor,Consumer,2,420,0.15
+ORD2298,2025-07-29,West,Accessories,USB-C Hub,Consumer,3,45,0.1
+ORD2092,2025-07-30,South,Monitors,27in 4K Monitor,Consumer,3,420,0
+ORD2098,2025-07-31,South,Monitors,24in Monitor,Consumer,2,180,0
+ORD2223,2025-07-31,East,Accessories,USB-C Hub,Small Business,8,45,0
+ORD2978,2025-07-31,East,Accessories,USB-C Hub,Consumer,7,45,0
+ORD3156,2025-07-31,East,Monitors,27in 4K Monitor,Small Business,2,420,0.15
+ORD2762,2025-08-01,East,Laptops,Air 13 Laptop,Small Business,2,900,0
+ORD3140,2025-08-01,South,Accessories,Wireless Mouse,Consumer,5,25,0.15
+ORD2144,2025-08-02,North,Monitors,27in 4K Monitor,Small Business,2,420,0.15
+ORD2373,2025-08-02,East,Accessories,USB-C Hub,Small Business,4,45,0
+ORD2551,2025-08-02,North,Accessories,Mechanical Keyboard,Consumer,5,80,0
+ORD2005,2025-08-03,North,Laptops,Air 13 Laptop,Small Business,3,900,0
+ORD2696,2025-08-03,West,Accessories,Mechanical Keyboard,Small Business,6,80,0.1
+ORD2966,2025-08-03,South,Monitors,24in Monitor,Consumer,2,180,0
+ORD2246,2025-08-04,West,Software,Office Suite,Consumer,3,130,0
+ORD2249,2025-08-04,East,Software,Security Suite,Consumer,7,60,0.1
+ORD3004,2025-08-04,West,Monitors,24in Monitor,Consumer,2,180,0
+ORD3152,2025-08-04,East,Accessories,USB-C Hub,Consumer,7,45,0.1
+ORD2193,2025-08-05,South,Accessories,Mechanical Keyboard,Consumer,6,80,0
+ORD2395,2025-08-06,North,Laptops,Pro 14 Laptop,Small Business,2,1200,0
+ORD2528,2025-08-06,South,Accessories,Mechanical Keyboard,Small Business,2,80,0
+ORD2729,2025-08-06,North,Monitors,27in 4K Monitor,Consumer,1,420,0.1
+ORD2096,2025-08-07,North,Laptops,Pro 14 Laptop,Consumer,3,1200,0
+ORD2332,2025-08-07,West,Software,Office Suite,Consumer,8,130,0
+ORD2425,2025-08-07,East,Accessories,Mechanical Keyboard,Small Business,4,80,0
+ORD2702,2025-08-07,East,Accessories,Wireless Mouse,Consumer,2,25,0
+ORD2834,2025-08-07,South,Laptops,Air 13 Laptop,Small Business,1,900,0
+ORD3032,2025-08-07,East,Laptops,Pro 14 Laptop,Small Business,2,1200,0.1
+ORD2066,2025-08-09,North,Laptops,Air 13 Laptop,Enterprise,12,900,0.2
+ORD2248,2025-08-09,East,Accessories,Wireless Mouse,Consumer,1,25,0
+ORD2818,2025-08-09,West,Accessories,Wireless Mouse,Small Business,5,25,0.15
+ORD2939,2025-08-09,North,Accessories,Wireless Mouse,Consumer,1,25,0.05
+ORD2989,2025-08-09,West,Monitors,27in 4K Monitor,Consumer,3,420,0.15
+ORD3055,2025-08-09,North,Accessories,USB-C Hub,Small Business,6,45,0.05
+ORD2930,2025-08-11,West,Monitors,27in 4K Monitor,Consumer,3,420,0
+ORD2596,2025-08-12,West,Monitors,24in Monitor,Enterprise,6,180,0.1
+ORD2661,2025-08-12,West,Laptops,Pro 14 Laptop,Enterprise,4,1200,0.1
+ORD3114,2025-08-12,East,Monitors,24in Monitor,Consumer,2,180,0
+ORD2231,2025-08-13,East,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD2258,2025-08-13,East,Laptops,Pro 14 Laptop,Consumer,3,1200,0
+ORD2588,2025-08-13,West,Monitors,24in Monitor,Small Business,1,180,0.1
+ORD2832,2025-08-13,South,Laptops,Pro 14 Laptop,Enterprise,3,1200,0.15
+ORD2316,2025-08-14,North,Laptops,Air 13 Laptop,Enterprise,12,900,0.15
+ORD2360,2025-08-14,East,Accessories,Wireless Mouse,Consumer,4,25,0
+ORD2600,2025-08-14,South,Accessories,USB-C Hub,Small Business,8,45,0
+ORD2835,2025-08-14,East,Software,Security Suite,Enterprise,35,60,0.1
+ORD2845,2025-08-14,West,Software,Security Suite,Consumer,4,60,0.15
+ORD2903,2025-08-14,East,Laptops,Pro 14 Laptop,Consumer,3,1200,0.15
+ORD2925,2025-08-14,West,Accessories,Wireless Mouse,Consumer,4,25,0.05
+ORD3042,2025-08-14,East,Monitors,27in 4K Monitor,Enterprise,6,420,0.15
+ORD2048,2025-08-15,South,Monitors,27in 4K Monitor,Consumer,3,420,0
+ORD2995,2025-08-15,West,Accessories,Wireless Mouse,Consumer,8,25,0.1
+ORD3197,2025-08-15,South,Accessories,Mechanical Keyboard,Consumer,2,80,0.15
+ORD2330,2025-08-16,South,Accessories,Wireless Mouse,Consumer,7,25,0.1
+ORD2417,2025-08-16,North,Accessories,Wireless Mouse,Consumer,8,25,0
+ORD2504,2025-08-16,North,Laptops,Pro 14 Laptop,Consumer,3,1200,0
+ORD2985,2025-08-17,West,Accessories,Mechanical Keyboard,Consumer,8,80,0.15
+ORD2927,2025-08-18,South,Software,Security Suite,Small Business,1,60,0
+ORD2086,2025-08-19,South,Monitors,27in 4K Monitor,Consumer,2,420,0
+ORD2964,2025-08-19,North,Accessories,Wireless Mouse,Consumer,7,25,0.15
+ORD2968,2025-08-19,North,Accessories,Mechanical Keyboard,Consumer,5,80,0.05
+ORD3130,2025-08-19,East,Software,Security Suite,Consumer,6,60,0.15
+ORD2229,2025-08-20,South,Laptops,Air 13 Laptop,Small Business,1,900,0.1
+ORD2286,2025-08-20,East,Laptops,Pro 14 Laptop,Consumer,2,1200,0
+ORD2328,2025-08-20,East,Accessories,Mechanical Keyboard,Consumer,7,80,0.1
+ORD2646,2025-08-20,East,Laptops,Air 13 Laptop,Small Business,2,900,0
+ORD2936,2025-08-20,North,Software,Security Suite,Small Business,2,60,0.05
+ORD2586,2025-08-21,West,Software,Security Suite,Consumer,4,60,0
+ORD2657,2025-08-21,East,Accessories,Mechanical Keyboard,Consumer,4,80,0.1
+ORD2218,2025-08-22,North,Monitors,27in 4K Monitor,Small Business,1,420,0.15
+ORD2714,2025-08-22,West,Accessories,Mechanical Keyboard,Small Business,4,80,0.15
+ORD2868,2025-08-22,West,Software,Office Suite,Consumer,4,130,0
+ORD3099,2025-08-23,South,Accessories,Wireless Mouse,Enterprise,20,25,0.2
+ORD2450,2025-08-24,North,Monitors,24in Monitor,Consumer,3,180,0
+ORD2478,2025-08-24,North,Software,Office Suite,Consumer,6,130,0.05
+ORD2840,2025-08-24,North,Laptops,Air 13 Laptop,Enterprise,4,900,0.1
+ORD3050,2025-08-24,East,Accessories,Wireless Mouse,Consumer,6,25,0.15
+ORD3198,2025-08-24,East,Laptops,Pro 14 Laptop,Small Business,1,1200,0
+ORD2491,2025-08-25,East,Accessories,Mechanical Keyboard,Consumer,2,80,0.05
+ORD2520,2025-08-25,North,Laptops,Gaming 16 Laptop,Consumer,3,1600,0.15
+ORD2036,2025-08-26,South,Software,Office Suite,Consumer,3,130,0
+ORD2135,2025-08-26,West,Laptops,Air 13 Laptop,Enterprise,5,900,0.15
+ORD2204,2025-08-26,South,Monitors,24in Monitor,Consumer,2,180,0.15
+ORD2209,2025-08-26,North,Accessories,Mechanical Keyboard,Small Business,5,80,0.05
+ORD2334,2025-08-26,South,Accessories,Mechanical Keyboard,Consumer,1,80,0.15
+ORD3176,2025-08-26,North,Accessories,Mechanical Keyboard,Consumer,2,80,0
+ORD2605,2025-08-27,North,Accessories,Wireless Mouse,Small Business,1,25,0.1
+ORD2913,2025-08-27,South,Monitors,24in Monitor,Consumer,3,180,0.15
+ORD2421,2025-08-28,South,Accessories,Mechanical Keyboard,Consumer,6,80,0.1
+ORD3116,2025-08-28,North,Laptops,Pro 14 Laptop,Small Business,1,1200,0
+ORD2671,2025-08-29,East,Software,Security Suite,Consumer,7,60,0
+ORD2718,2025-08-29,South,Accessories,Mechanical Keyboard,Small Business,6,80,0.1
+ORD3158,2025-08-29,North,Monitors,27in 4K Monitor,Consumer,2,420,0
+ORD2253,2025-08-30,North,Monitors,24in Monitor,Consumer,3,180,0
+ORD2994,2025-08-30,West,Monitors,27in 4K Monitor,Small Business,1,420,0.15
+ORD2077,2025-08-31,North,Laptops,Air 13 Laptop,Consumer,1,900,0
+ORD2157,2025-08-31,South,Laptops,Air 13 Laptop,Consumer,1,900,0.05
+ORD2232,2025-08-31,East,Laptops,Air 13 Laptop,Enterprise,15,900,0.1
+ORD2238,2025-08-31,West,Accessories,Wireless Mouse,Consumer,6,25,0.05
+ORD3100,2025-08-31,East,Monitors,27in 4K Monitor,Small Business,3,420,0
+ORD3182,2025-08-31,East,Accessories,Mechanical Keyboard,Consumer,6,80,0.15
+ORD2063,2025-09-01,North,Accessories,USB-C Hub,Enterprise,35,45,0.2
+ORD2217,2025-09-01,East,Accessories,Mechanical Keyboard,Small Business,7,80,0.15
+ORD2359,2025-09-01,East,Accessories,Mechanical Keyboard,Small Business,5,80,0.1
+ORD2408,2025-09-01,West,Laptops,Gaming 16 Laptop,Consumer,1,1600,0
+ORD2445,2025-09-01,North,Monitors,27in 4K Monitor,Consumer,3,420,0
+ORD2543,2025-09-01,South,Accessories,Mechanical Keyboard,Consumer,4,80,0
+ORD2801,2025-09-01,East,Accessories,USB-C Hub,Enterprise,5,45,0.2
+ORD3008,2025-09-01,North,Monitors,24in Monitor,Consumer,2,180,0
+ORD3048,2025-09-01,West,Laptops,Air 13 Laptop,Enterprise,8,900,0.1
+ORD2947,2025-09-02,South,Software,Office Suite,Small Business,1,130,0
+ORD2034,2025-09-03,West,Accessories,USB-C Hub,Consumer,2,45,0.05
+ORD2394,2025-09-03,North,Monitors,24in Monitor,Consumer,3,180,0.1
+ORD2763,2025-09-03,West,Software,Office Suite,Consumer,7,130,0
+ORD2843,2025-09-03,East,Laptops,Gaming 16 Laptop,Consumer,1,1600,0.1
+ORD3124,2025-09-03,West,Monitors,24in Monitor,Consumer,2,180,0
+ORD2518,2025-09-04,North,Monitors,24in Monitor,Consumer,2,180,0
+ORD2970,2025-09-04,West,Monitors,27in 4K Monitor,Consumer,1,420,0.1
+ORD2422,2025-09-05,South,Laptops,Air 13 Laptop,Enterprise,6,900,0.2
+ORD2581,2025-09-05,North,Accessories,Mechanical Keyboard,Enterprise,12,80,0.2
+ORD2826,2025-09-05,South,Monitors,27in 4K Monitor,Enterprise,12,420,0.15
+ORD2857,2025-09-05,East,Laptops,Air 13 Laptop,Consumer,3,900,0
+ORD2867,2025-09-05,East,Software,Office Suite,Consumer,8,130,0.05
+ORD3142,2025-09-05,West,Laptops,Gaming 16 Laptop,Consumer,1,1600,0
+ORD2019,2025-09-06,West,Laptops,Air 13 Laptop,Consumer,2,900,0.1
+ORD2641,2025-09-06,East,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD3009,2025-09-06,North,Accessories,Wireless Mouse,Enterprise,6,25,0.15
+ORD3167,2025-09-06,South,Accessories,USB-C Hub,Consumer,4,45,0.05
+ORD2051,2025-09-07,North,Monitors,24in Monitor,Consumer,2,180,0.1
+ORD2640,2025-09-07,North,Accessories,USB-C Hub,Consumer,7,45,0
+ORD2081,2025-09-08,South,Accessories,Mechanical Keyboard,Consumer,2,80,0.1
+ORD2215,2025-09-08,West,Laptops,Air 13 Laptop,Small Business,1,900,0.15
+ORD2482,2025-09-08,East,Accessories,Mechanical Keyboard,Small Business,7,80,0
+ORD2940,2025-09-08,East,Software,Office Suite,Small Business,6,130,0
+ORD3166,2025-09-08,South,Software,Security Suite,Consumer,4,60,0
+ORD2288,2025-09-09,North,Accessories,Mechanical Keyboard,Consumer,1,80,0.15
+ORD2346,2025-09-09,West,Accessories,Wireless Mouse,Small Business,6,25,0
+ORD2938,2025-09-09,South,Laptops,Gaming 16 Laptop,Consumer,1,1600,0.1
+ORD2942,2025-09-09,North,Monitors,27in 4K Monitor,Small Business,3,420,0.1
+ORD2241,2025-09-10,West,Accessories,Mechanical Keyboard,Small Business,3,80,0.1
+ORD2141,2025-09-11,East,Laptops,Pro 14 Laptop,Small Business,3,1200,0.1
+ORD2490,2025-09-12,West,Monitors,24in Monitor,Consumer,3,180,0.05
+ORD2753,2025-09-12,West,Accessories,Wireless Mouse,Small Business,3,25,0.1
+ORD2099,2025-09-13,South,Software,Office Suite,Small Business,4,130,0
+ORD2109,2025-09-13,West,Monitors,24in Monitor,Consumer,3,180,0.05
+ORD2233,2025-09-13,North,Accessories,USB-C Hub,Consumer,6,45,0.05
+ORD2454,2025-09-13,North,Accessories,Wireless Mouse,Consumer,5,25,0
+ORD2649,2025-09-13,East,Laptops,Air 13 Laptop,Consumer,2,900,0.15
+ORD2663,2025-09-13,East,Accessories,Mechanical Keyboard,Enterprise,20,80,0.1
+ORD3007,2025-09-13,South,Laptops,Gaming 16 Laptop,Small Business,2,1600,0.1
+ORD2040,2025-09-14,North,Accessories,Mechanical Keyboard,Small Business,3,80,0
+ORD2575,2025-09-14,North,Accessories,Wireless Mouse,Small Business,7,25,0
+ORD2771,2025-09-14,West,Accessories,USB-C Hub,Small Business,5,45,0.05
+ORD2870,2025-09-14,East,Accessories,USB-C Hub,Small Business,6,45,0.05
+ORD3119,2025-09-14,North,Monitors,24in Monitor,Small Business,1,180,0
+ORD2163,2025-09-15,West,Accessories,USB-C Hub,Consumer,4,45,0
+ORD2375,2025-09-15,East,Monitors,27in 4K Monitor,Small Business,3,420,0.15
+ORD2573,2025-09-15,North,Accessories,Wireless Mouse,Small Business,7,25,0
+ORD2880,2025-09-15,East,Laptops,Pro 14 Laptop,Consumer,3,1200,0.1
+ORD2905,2025-09-15,North,Laptops,Pro 14 Laptop,Small Business,3,1200,0.1
+ORD3024,2025-09-15,West,Accessories,Mechanical Keyboard,Consumer,2,80,0.05
+ORD2148,2025-09-16,North,Accessories,Wireless Mouse,Small Business,2,25,0
+ORD2158,2025-09-16,East,Laptops,Gaming 16 Laptop,Consumer,3,1600,0
+ORD2583,2025-09-16,South,Accessories,USB-C Hub,Consumer,2,45,0.1
+ORD2045,2025-09-17,South,Laptops,Pro 14 Laptop,Consumer,3,1200,0.1
+ORD2083,2025-09-17,West,Accessories,Mechanical Keyboard,Consumer,4,80,0
+ORD2277,2025-09-17,South,Accessories,Wireless Mouse,Consumer,4,25,0.15
+ORD2847,2025-09-17,South,Software,Security Suite,Small Business,3,60,0
+ORD2931,2025-09-17,North,Accessories,USB-C Hub,Small Business,5,45,0.15
+ORD2955,2025-09-17,East,Accessories,Wireless Mouse,Consumer,3,25,0
+ORD2159,2025-09-19,North,Monitors,27in 4K Monitor,Small Business,1,420,0
+ORD2825,2025-09-19,East,Accessories,Mechanical Keyboard,Consumer,1,80,0
+ORD2848,2025-09-19,East,Laptops,Air 13 Laptop,Enterprise,3,900,0.15
+ORD2980,2025-09-19,North,Laptops,Pro 14 Laptop,Consumer,2,1200,0
+ORD2804,2025-09-20,West,Accessories,USB-C Hub,Consumer,5,45,0.05
+ORD2380,2025-09-21,East,Laptops,Gaming 16 Laptop,Consumer,2,1600,0
+ORD2407,2025-09-21,North,Monitors,27in 4K Monitor,Small Business,1,420,0.1
+ORD2725,2025-09-21,East,Laptops,Gaming 16 Laptop,Small Business,1,1600,0.15
+ORD3061,2025-09-21,East,Accessories,USB-C Hub,Consumer,8,45,0
+ORD2297,2025-09-23,West,Accessories,USB-C Hub,Enterprise,16,45,0.1
+ORD2739,2025-09-23,North,Accessories,Wireless Mouse,Small Business,4,25,0
+ORD2899,2025-09-23,East,Accessories,Wireless Mouse,Small Business,8,25,0
+ORD2901,2025-09-23,North,Laptops,Air 13 Laptop,Enterprise,2,900,0.2
+ORD2615,2025-09-24,South,Software,Office Suite,Enterprise,4,130,0.1
+ORD2480,2025-09-25,East,Accessories,Wireless Mouse,Consumer,5,25,0.05
+ORD2679,2025-09-25,South,Accessories,USB-C Hub,Consumer,5,45,0
+ORD2485,2025-09-26,East,Software,Office Suite,Consumer,5,130,0.1
+ORD3049,2025-09-26,South,Laptops,Air 13 Laptop,Enterprise,4,900,0.2
+ORD2374,2025-09-27,North,Software,Security Suite,Consumer,6,60,0.15
+ORD2463,2025-09-27,South,Laptops,Gaming 16 Laptop,Small Business,3,1600,0.15
+ORD2474,2025-09-27,South,Monitors,27in 4K Monitor,Consumer,3,420,0.15
+ORD2514,2025-09-27,North,Accessories,Wireless Mouse,Small Business,8,25,0
+ORD2549,2025-09-27,North,Monitors,24in Monitor,Enterprise,8,180,0.2
+ORD3018,2025-09-27,West,Accessories,USB-C Hub,Small Business,5,45,0
+ORD3117,2025-09-27,West,Laptops,Air 13 Laptop,Consumer,1,900,0
+ORD2420,2025-09-28,North,Software,Office Suite,Consumer,6,130,0.15
+ORD2952,2025-09-28,South,Accessories,Wireless Mouse,Consumer,1,25,0.05
+ORD3078,2025-09-28,West,Monitors,27in 4K Monitor,Enterprise,4,420,0.1
+ORD2302,2025-09-29,West,Laptops,Pro 14 Laptop,Enterprise,3,1200,0.1
+ORD2889,2025-09-29,West,Accessories,Wireless Mouse,Enterprise,21,25,0.2
+ORD2585,2025-09-30,South,Software,Office Suite,Small Business,3,130,0.05
+ORD2687,2025-09-30,South,Laptops,Pro 14 Laptop,Small Business,1,1200,0.1
+ORD3125,2025-09-30,West,Accessories,Wireless Mouse,Consumer,4,25,0
+ORD2190,2025-10-01,West,Laptops,Gaming 16 Laptop,Enterprise,3,1600,0.1
+ORD2526,2025-10-01,East,Software,Office Suite,Consumer,1,130,0.05
+ORD3095,2025-10-01,South,Accessories,Mechanical Keyboard,Consumer,7,80,0.1
+ORD3165,2025-10-01,West,Accessories,USB-C Hub,Consumer,7,45,0.15
+ORD2333,2025-10-02,West,Accessories,Mechanical Keyboard,Small Business,7,80,0.05
+ORD2500,2025-10-02,East,Software,Security Suite,Small Business,3,60,0
+ORD2524,2025-10-02,East,Accessories,Wireless Mouse,Consumer,1,25,0.1
+ORD2131,2025-10-03,West,Monitors,24in Monitor,Small Business,2,180,0
+ORD2180,2025-10-03,North,Monitors,27in 4K Monitor,Consumer,3,420,0.05
+ORD2731,2025-10-03,North,Accessories,Wireless Mouse,Consumer,3,25,0
+ORD3069,2025-10-03,North,Laptops,Air 13 Laptop,Small Business,2,900,0
+ORD2267,2025-10-04,North,Monitors,24in Monitor,Consumer,3,180,0.1
+ORD2929,2025-10-04,East,Accessories,Wireless Mouse,Consumer,6,25,0.1
+ORD3153,2025-10-04,West,Monitors,24in Monitor,Small Business,3,180,0.15
+ORD2398,2025-10-05,South,Accessories,USB-C Hub,Enterprise,15,45,0.2
+ORD2493,2025-10-05,North,Monitors,27in 4K Monitor,Small Business,2,420,0
+ORD3086,2025-10-05,South,Software,Office Suite,Enterprise,12,130,0.1
+ORD2244,2025-10-06,East,Accessories,USB-C Hub,Small Business,2,45,0
+ORD2447,2025-10-06,East,Accessories,Wireless Mouse,Consumer,6,25,0.15
+ORD2484,2025-10-06,South,Accessories,Wireless Mouse,Consumer,8,25,0
+ORD2557,2025-10-06,North,Accessories,Mechanical Keyboard,Small Business,7,80,0.05
+ORD2620,2025-10-06,West,Software,Security Suite,Consumer,4,60,0
+ORD3051,2025-10-06,South,Monitors,27in 4K Monitor,Consumer,2,420,0
+ORD2464,2025-10-07,East,Laptops,Air 13 Laptop,Enterprise,4,900,0.1
+ORD2512,2025-10-07,East,Laptops,Pro 14 Laptop,Small Business,2,1200,0
+ORD2858,2025-10-07,West,Monitors,24in Monitor,Small Business,3,180,0
+ORD2895,2025-10-07,East,Laptops,Pro 14 Laptop,Small Business,1,1200,0
+ORD3012,2025-10-07,East,Software,Security Suite,Small Business,4,60,0.1
+ORD2759,2025-10-08,West,Accessories,Mechanical Keyboard,Consumer,1,80,0.1
+ORD2953,2025-10-08,East,Monitors,27in 4K Monitor,Consumer,1,420,0.05
+ORD2017,2025-10-09,South,Laptops,Air 13 Laptop,Enterprise,10,900,0.15
+ORD2496,2025-10-09,East,Accessories,USB-C Hub,Consumer,7,45,0
+ORD2747,2025-10-09,East,Software,Security Suite,Consumer,5,60,0.05
+ORD2910,2025-10-09,South,Accessories,Wireless Mouse,Consumer,8,25,0
+ORD2993,2025-10-09,East,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD3112,2025-10-09,North,Accessories,USB-C Hub,Consumer,6,45,0
+ORD2322,2025-10-10,North,Software,Security Suite,Small Business,7,60,0.05
+ORD2745,2025-10-10,South,Laptops,Pro 14 Laptop,Consumer,1,1200,0.1
+ORD2752,2025-10-10,West,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD3066,2025-10-10,North,Accessories,Wireless Mouse,Small Business,8,25,0.15
+ORD2265,2025-10-11,East,Accessories,USB-C Hub,Enterprise,16,45,0.2
+ORD2405,2025-10-11,South,Accessories,USB-C Hub,Consumer,2,45,0.05
+ORD2788,2025-10-11,North,Accessories,USB-C Hub,Consumer,4,45,0.15
+ORD3075,2025-10-11,West,Laptops,Gaming 16 Laptop,Small Business,1,1600,0
+ORD2329,2025-10-12,East,Monitors,24in Monitor,Small Business,2,180,0.05
+ORD2919,2025-10-12,East,Monitors,24in Monitor,Small Business,1,180,0.15
+ORD3184,2025-10-12,West,Software,Security Suite,Consumer,8,60,0
+ORD2920,2025-10-13,West,Monitors,27in 4K Monitor,Enterprise,10,420,0.15
+ORD2519,2025-10-14,South,Monitors,24in Monitor,Small Business,3,180,0.05
+ORD2565,2025-10-14,West,Accessories,Wireless Mouse,Consumer,6,25,0.15
+ORD2175,2025-10-15,West,Accessories,USB-C Hub,Consumer,8,45,0
+ORD2247,2025-10-15,East,Software,Office Suite,Consumer,6,130,0
+ORD2310,2025-10-15,North,Accessories,USB-C Hub,Enterprise,20,45,0.2
+ORD2495,2025-10-16,South,Monitors,24in Monitor,Small Business,2,180,0
+ORD2821,2025-10-17,East,Accessories,Wireless Mouse,Consumer,6,25,0
+ORD3151,2025-10-17,West,Monitors,24in Monitor,Small Business,1,180,0.1
+ORD2711,2025-10-18,East,Accessories,USB-C Hub,Enterprise,9,45,0.15
+ORD2859,2025-10-18,North,Monitors,27in 4K Monitor,Consumer,1,420,0
+ORD2946,2025-10-18,South,Software,Office Suite,Consumer,3,130,0.1
+ORD2601,2025-10-19,East,Laptops,Air 13 Laptop,Consumer,3,900,0.15
+ORD2873,2025-10-20,West,Laptops,Air 13 Laptop,Consumer,1,900,0.05
+ORD2336,2025-10-21,North,Laptops,Air 13 Laptop,Consumer,2,900,0.1
+ORD2574,2025-10-21,East,Monitors,24in Monitor,Consumer,3,180,0
+ORD2792,2025-10-21,North,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD2009,2025-10-22,South,Accessories,Mechanical Keyboard,Small Business,5,80,0.1
+ORD2146,2025-10-23,West,Accessories,Wireless Mouse,Consumer,1,25,0.1
+ORD2472,2025-10-23,North,Monitors,27in 4K Monitor,Small Business,3,420,0.1
+ORD2879,2025-10-23,West,Laptops,Gaming 16 Laptop,Small Business,2,1600,0.15
+ORD2084,2025-10-25,North,Monitors,27in 4K Monitor,Enterprise,4,420,0.1
+ORD2402,2025-10-25,West,Accessories,Wireless Mouse,Small Business,7,25,0
+ORD2002,2025-10-26,North,Accessories,Wireless Mouse,Consumer,7,25,0
+ORD2155,2025-10-26,North,Accessories,Mechanical Keyboard,Consumer,8,80,0
+ORD2431,2025-10-26,West,Accessories,Mechanical Keyboard,Small Business,8,80,0
+ORD3192,2025-10-26,West,Accessories,Wireless Mouse,Small Business,1,25,0.1
+ORD2008,2025-10-27,West,Accessories,Wireless Mouse,Small Business,4,25,0
+ORD2306,2025-10-27,East,Accessories,Wireless Mouse,Consumer,3,25,0.1
+ORD2732,2025-10-27,East,Laptops,Air 13 Laptop,Small Business,3,900,0
+ORD2793,2025-10-27,West,Accessories,Mechanical Keyboard,Small Business,7,80,0.05
+ORD2273,2025-10-28,East,Accessories,Mechanical Keyboard,Consumer,8,80,0.1
+ORD2337,2025-10-28,South,Accessories,Wireless Mouse,Consumer,6,25,0
+ORD2950,2025-10-28,North,Monitors,24in Monitor,Consumer,3,180,0.05
+ORD2476,2025-10-29,East,Accessories,Wireless Mouse,Consumer,6,25,0.1
+ORD2768,2025-10-29,West,Laptops,Air 13 Laptop,Enterprise,15,900,0.15
+ORD2627,2025-10-30,North,Laptops,Pro 14 Laptop,Small Business,2,1200,0
+ORD2928,2025-10-30,North,Monitors,27in 4K Monitor,Small Business,2,420,0
+ORD2250,2025-10-31,West,Monitors,24in Monitor,Consumer,2,180,0.1
+ORD2307,2025-10-31,North,Accessories,USB-C Hub,Small Business,7,45,0
+ORD2664,2025-10-31,West,Accessories,Wireless Mouse,Enterprise,15,25,0.15
+ORD3164,2025-10-31,East,Monitors,27in 4K Monitor,Small Business,3,420,0
+ORD2542,2025-11-01,West,Accessories,Mechanical Keyboard,Consumer,8,80,0
+ORD3098,2025-11-01,West,Laptops,Gaming 16 Laptop,Consumer,2,1600,0.15
+ORD3141,2025-11-01,East,Laptops,Pro 14 Laptop,Consumer,2,1200,0
+ORD2072,2025-11-02,South,Accessories,Mechanical Keyboard,Consumer,6,80,0.1
+ORD2894,2025-11-02,North,Laptops,Pro 14 Laptop,Small Business,4,1200,0
+ORD2908,2025-11-02,North,Laptops,Air 13 Laptop,Consumer,6,900,0
+ORD2944,2025-11-02,South,Software,Security Suite,Enterprise,16,60,0.15
+ORD3113,2025-11-02,East,Monitors,24in Monitor,Consumer,2,180,0.05
+ORD2439,2025-11-03,South,Software,Office Suite,Consumer,6,130,0
+ORD2530,2025-11-03,South,Laptops,Pro 14 Laptop,Small Business,5,1200,0
+ORD2603,2025-11-03,South,Monitors,24in Monitor,Consumer,3,180,0
+ORD2651,2025-11-03,South,Monitors,27in 4K Monitor,Consumer,2,420,0
+ORD3185,2025-11-03,East,Accessories,USB-C Hub,Consumer,3,45,0.15
+ORD2257,2025-11-04,North,Software,Security Suite,Small Business,6,60,0.1
+ORD2194,2025-11-05,East,Monitors,24in Monitor,Small Business,1,180,0
+ORD2535,2025-11-05,East,Laptops,Gaming 16 Laptop,Consumer,2,1600,0
+ORD3063,2025-11-05,North,Laptops,Air 13 Laptop,Consumer,3,900,0.1
+ORD2046,2025-11-07,East,Monitors,27in 4K Monitor,Small Business,2,420,0
+ORD3043,2025-11-07,North,Accessories,USB-C Hub,Consumer,6,45,0.05
+ORD3188,2025-11-07,North,Accessories,USB-C Hub,Small Business,3,45,0.15
+ORD2274,2025-11-08,West,Accessories,Wireless Mouse,Consumer,3,25,0
+ORD2776,2025-11-08,North,Laptops,Pro 14 Laptop,Small Business,4,1200,0
+ORD2748,2025-11-09,East,Monitors,27in 4K Monitor,Consumer,5,420,0.1
+ORD3091,2025-11-09,West,Laptops,Pro 14 Laptop,Small Business,2,1200,0
+ORD3179,2025-11-09,East,Laptops,Pro 14 Laptop,Consumer,2,1200,0
+ORD2219,2025-11-11,South,Laptops,Air 13 Laptop,Consumer,3,900,0.05
+ORD2123,2025-11-12,North,Monitors,27in 4K Monitor,Enterprise,4,420,0.2
+ORD2390,2025-11-12,South,Laptops,Air 13 Laptop,Consumer,4,900,0
+ORD2443,2025-11-13,South,Monitors,24in Monitor,Small Business,2,180,0.1
+ORD2850,2025-11-13,West,Accessories,Wireless Mouse,Consumer,9,25,0
+ORD2862,2025-11-13,West,Accessories,USB-C Hub,Consumer,4,45,0
+ORD2399,2025-11-14,North,Monitors,27in 4K Monitor,Small Business,2,420,0.05
+ORD2080,2025-11-15,East,Laptops,Pro 14 Laptop,Consumer,4,1200,0.15
+ORD2187,2025-11-15,East,Accessories,Wireless Mouse,Consumer,4,25,0
+ORD2214,2025-11-15,West,Accessories,USB-C Hub,Enterprise,12,45,0.15
+ORD2973,2025-11-15,North,Software,Office Suite,Consumer,4,130,0.05
+ORD3121,2025-11-15,East,Laptops,Pro 14 Laptop,Consumer,3,1200,0.05
+ORD2844,2025-11-16,North,Accessories,Mechanical Keyboard,Small Business,8,80,0
+ORD2105,2025-11-17,North,Accessories,USB-C Hub,Small Business,5,45,0.1
+ORD2170,2025-11-17,South,Accessories,Wireless Mouse,Consumer,4,25,0
+ORD2497,2025-11-17,North,Accessories,USB-C Hub,Enterprise,12,45,0.1
+ORD2744,2025-11-17,South,Monitors,27in 4K Monitor,Small Business,4,420,0.1
+ORD3015,2025-11-17,South,Monitors,27in 4K Monitor,Consumer,5,420,0
+ORD2004,2025-11-18,East,Laptops,Gaming 16 Laptop,Consumer,2,1600,0
+ORD2073,2025-11-18,South,Monitors,24in Monitor,Enterprise,6,180,0.2
+ORD2220,2025-11-18,East,Accessories,Mechanical Keyboard,Consumer,5,80,0.1
+ORD2255,2025-11-18,East,Accessories,USB-C Hub,Enterprise,10,45,0.1
+ORD2730,2025-11-18,East,Laptops,Pro 14 Laptop,Enterprise,9,1200,0.1
+ORD2259,2025-11-19,West,Accessories,Mechanical Keyboard,Enterprise,27,80,0.2
+ORD2079,2025-11-20,East,Laptops,Pro 14 Laptop,Consumer,3,1200,0
+ORD2121,2025-11-20,South,Monitors,27in 4K Monitor,Consumer,1,420,0
+ORD2311,2025-11-20,North,Laptops,Pro 14 Laptop,Consumer,5,1200,0
+ORD2326,2025-11-20,West,Laptops,Pro 14 Laptop,Consumer,3,1200,0.05
+ORD2124,2025-11-21,West,Laptops,Pro 14 Laptop,Consumer,3,1200,0.05
+ORD2189,2025-11-21,North,Laptops,Pro 14 Laptop,Consumer,3,1200,0
+ORD2222,2025-11-21,North,Accessories,USB-C Hub,Consumer,3,45,0.15
+ORD2604,2025-11-21,East,Monitors,24in Monitor,Consumer,1,180,0
+ORD2760,2025-11-21,South,Accessories,Wireless Mouse,Enterprise,17,25,0.1
+ORD2957,2025-11-21,East,Monitors,27in 4K Monitor,Enterprise,6,420,0.15
+ORD3028,2025-11-21,North,Accessories,USB-C Hub,Consumer,10,45,0.1
+ORD3127,2025-11-21,West,Software,Office Suite,Consumer,6,130,0
+ORD2065,2025-11-22,North,Software,Office Suite,Enterprise,2,130,0.15
+ORD2166,2025-11-22,West,Software,Security Suite,Small Business,5,60,0.15
+ORD2199,2025-11-22,East,Accessories,USB-C Hub,Small Business,2,45,0
+ORD2242,2025-11-22,North,Software,Security Suite,Small Business,7,60,0
+ORD2971,2025-11-22,East,Laptops,Air 13 Laptop,Small Business,2,900,0
+ORD2226,2025-11-23,North,Software,Office Suite,Enterprise,17,130,0.15
+ORD2606,2025-11-23,East,Accessories,Wireless Mouse,Consumer,1,25,0
+ORD3154,2025-11-23,West,Laptops,Air 13 Laptop,Small Business,3,900,0.05
+ORD2169,2025-11-24,West,Software,Security Suite,Small Business,3,60,0.1
+ORD2276,2025-11-24,South,Laptops,Pro 14 Laptop,Consumer,4,1200,0.15
+ORD2599,2025-11-24,West,Laptops,Pro 14 Laptop,Enterprise,5,1200,0.1
+ORD2717,2025-11-24,South,Monitors,27in 4K Monitor,Consumer,3,420,0.1
+ORD2735,2025-11-24,North,Accessories,Mechanical Keyboard,Small Business,4,80,0
+ORD3148,2025-11-24,East,Laptops,Gaming 16 Laptop,Small Business,1,1600,0
+ORD3199,2025-11-24,East,Accessories,Mechanical Keyboard,Small Business,7,80,0.1
+ORD2313,2025-11-25,East,Software,Security Suite,Small Business,1,60,0
+ORD2999,2025-11-25,West,Software,Security Suite,Small Business,9,60,0
+ORD2772,2025-11-26,West,Accessories,USB-C Hub,Consumer,3,45,0.15
+ORD2893,2025-11-26,South,Laptops,Air 13 Laptop,Consumer,2,900,0.1
+ORD2315,2025-11-28,North,Laptops,Gaming 16 Laptop,Enterprise,5,1600,0.1
+ORD2344,2025-11-28,West,Accessories,Wireless Mouse,Small Business,7,25,0
+ORD2667,2025-11-28,West,Accessories,Mechanical Keyboard,Small Business,4,80,0
+ORD3025,2025-11-28,South,Laptops,Gaming 16 Laptop,Small Business,1,1600,0
+ORD2078,2025-11-29,West,Accessories,Mechanical Keyboard,Consumer,5,80,0.1
+ORD2727,2025-11-29,East,Monitors,27in 4K Monitor,Consumer,2,420,0.1
+ORD3118,2025-11-29,East,Accessories,Mechanical Keyboard,Consumer,1,80,0
+ORD2536,2025-11-30,East,Accessories,Wireless Mouse,Enterprise,43,25,0.15
+ORD2888,2025-11-30,West,Accessories,Mechanical Keyboard,Consumer,8,80,0.1
+ORD2648,2025-12-01,West,Software,Security Suite,Small Business,1,60,0
+ORD2780,2025-12-01,East,Monitors,24in Monitor,Enterprise,2,180,0.15
+ORD2860,2025-12-01,West,Laptops,Gaming 16 Laptop,Consumer,3,1600,0.15
+ORD2070,2025-12-02,North,Accessories,Wireless Mouse,Consumer,5,25,0
+ORD2094,2025-12-02,North,Accessories,USB-C Hub,Consumer,3,45,0
+ORD2721,2025-12-02,West,Laptops,Gaming 16 Laptop,Small Business,1,1600,0.05
+ORD2828,2025-12-02,East,Accessories,Mechanical Keyboard,Small Business,5,80,0
+ORD3150,2025-12-02,East,Software,Office Suite,Small Business,2,130,0.1
+ORD2362,2025-12-03,East,Laptops,Pro 14 Laptop,Consumer,1,1200,0
+ORD3054,2025-12-03,North,Laptops,Pro 14 Laptop,Small Business,6,1200,0.1
+ORD3060,2025-12-03,East,Accessories,USB-C Hub,Enterprise,8,45,0.2
+ORD3138,2025-12-03,East,Monitors,24in Monitor,Consumer,1,180,0
+ORD2633,2025-12-04,East,Accessories,Mechanical Keyboard,Consumer,3,80,0
+ORD2918,2025-12-04,East,Accessories,Wireless Mouse,Consumer,3,25,0
+ORD2090,2025-12-05,South,Software,Office Suite,Enterprise,30,130,0.15
+ORD2660,2025-12-05,North,Laptops,Gaming 16 Laptop,Consumer,3,1600,0
+ORD2916,2025-12-05,West,Laptops,Gaming 16 Laptop,Small Business,3,1600,0
+ORD2529,2025-12-06,East,Accessories,USB-C Hub,Small Business,1,45,0
+ORD2623,2025-12-06,East,Software,Security Suite,Enterprise,7,60,0.2
+ORD2852,2025-12-06,North,Accessories,Mechanical Keyboard,Consumer,7,80,0.05
+ORD2460,2025-12-07,East,Software,Office Suite,Small Business,4,130,0.15
+ORD2720,2025-12-07,North,Laptops,Gaming 16 Laptop,Consumer,3,1600,0
+ORD2289,2025-12-09,West,Accessories,Mechanical Keyboard,Consumer,4,80,0.05
+ORD2416,2025-12-09,South,Laptops,Air 13 Laptop,Small Business,3,900,0
+ORD2572,2025-12-09,West,Accessories,Wireless Mouse,Consumer,2,25,0
+ORD2656,2025-12-09,East,Accessories,Wireless Mouse,Consumer,3,25,0.1
+ORD3157,2025-12-09,West,Monitors,24in Monitor,Consumer,2,180,0.15
+ORD2811,2025-12-10,South,Laptops,Air 13 Laptop,Small Business,3,900,0
+ORD2877,2025-12-11,East,Accessories,Wireless Mouse,Consumer,3,25,0
+ORD3088,2025-12-11,West,Accessories,USB-C Hub,Consumer,3,45,0.05
+ORD3021,2025-12-12,East,Laptops,Air 13 Laptop,Consumer,1,900,0.15
+ORD2382,2025-12-13,East,Accessories,Mechanical Keyboard,Enterprise,23,80,0.1
+ORD2909,2025-12-13,East,Laptops,Air 13 Laptop,Consumer,2,900,0
+ORD2406,2025-12-14,North,Accessories,USB-C Hub,Small Business,2,45,0.15
+ORD2513,2025-12-14,South,Laptops,Air 13 Laptop,Consumer,1,900,0.1
+ORD2743,2025-12-14,South,Accessories,Mechanical Keyboard,Consumer,1,80,0
+ORD2837,2025-12-14,North,Monitors,24in Monitor,Consumer,3,180,0
+ORD2021,2025-12-15,West,Accessories,Mechanical Keyboard,Consumer,8,80,0
+ORD2372,2025-12-15,North,Monitors,24in Monitor,Small Business,2,180,0
+ORD2426,2025-12-15,North,Software,Security Suite,Small Business,4,60,0.1
+ORD2499,2025-12-15,North,Accessories,Mechanical Keyboard,Enterprise,21,80,0.1
+ORD3079,2025-12-15,South,Accessories,Mechanical Keyboard,Enterprise,4,80,0.1
+ORD2018,2025-12-16,West,Software,Office Suite,Consumer,4,130,0
+ORD2044,2025-12-16,East,Accessories,Wireless Mouse,Enterprise,4,25,0.1
+ORD2456,2025-12-16,East,Software,Office Suite,Small Business,4,130,0.15
+ORD2666,2025-12-16,East,Monitors,24in Monitor,Consumer,2,180,0.15
+ORD3103,2025-12-16,North,Monitors,24in Monitor,Consumer,2,180,0.15
+ORD2458,2025-12-17,North,Laptops,Pro 14 Laptop,Consumer,5,1200,0
+ORD2540,2025-12-17,West,Laptops,Gaming 16 Laptop,Small Business,3,1600,0
+ORD2958,2025-12-17,North,Monitors,27in 4K Monitor,Consumer,2,420,0
+ORD3080,2025-12-17,East,Laptops,Gaming 16 Laptop,Enterprise,12,1600,0.1
+ORD3064,2025-12-18,North,Software,Office Suite,Small Business,6,130,0.05
+ORD3126,2025-12-18,South,Laptops,Gaming 16 Laptop,Consumer,3,1600,0.1
+ORD2230,2025-12-19,East,Monitors,27in 4K Monitor,Consumer,4,420,0.15
+ORD2467,2025-12-19,North,Accessories,Mechanical Keyboard,Small Business,7,80,0.15
+ORD2765,2025-12-19,South,Accessories,USB-C Hub,Consumer,9,45,0.05
+ORD2432,2025-12-20,South,Software,Office Suite,Enterprise,20,130,0.2
+ORD2761,2025-12-20,East,Accessories,USB-C Hub,Small Business,1,45,0
+ORD2012,2025-12-22,South,Accessories,Mechanical Keyboard,Consumer,2,80,0.05
+ORD2182,2025-12-22,West,Accessories,Wireless Mouse,Consumer,7,25,0.1
+ORD2470,2025-12-22,East,Accessories,Wireless Mouse,Enterprise,4,25,0.1
+ORD2481,2025-12-22,North,Accessories,USB-C Hub,Small Business,4,45,0
+ORD2869,2025-12-22,South,Laptops,Pro 14 Laptop,Consumer,2,1200,0
+ORD2013,2025-12-23,East,Laptops,Gaming 16 Laptop,Consumer,3,1600,0.05
+ORD2205,2025-12-23,North,Laptops,Air 13 Laptop,Small Business,4,900,0
+ORD2234,2025-12-23,East,Monitors,27in 4K Monitor,Consumer,2,420,0.15
+ORD2509,2025-12-23,North,Laptops,Air 13 Laptop,Consumer,1,900,0
+ORD2047,2025-12-24,East,Software,Security Suite,Enterprise,21,60,0.15
+ORD2186,2025-12-24,North,Laptops,Gaming 16 Laptop,Consumer,2,1600,0.05
+ORD2794,2025-12-24,North,Accessories,USB-C Hub,Enterprise,8,45,0.15
+ORD3037,2025-12-24,West,Software,Security Suite,Consumer,6,60,0
+ORD2211,2025-12-25,East,Monitors,27in 4K Monitor,Enterprise,9,420,0.2
+ORD2876,2025-12-25,West,Accessories,Wireless Mouse,Small Business,7,25,0.05
+ORD2377,2025-12-26,West,Accessories,Wireless Mouse,Small Business,4,25,0
+ORD2527,2025-12-26,East,Monitors,24in Monitor,Consumer,3,180,0
+ORD2589,2025-12-26,West,Accessories,Wireless Mouse,Enterprise,2,25,0.15
+ORD2085,2025-12-27,South,Accessories,Mechanical Keyboard,Consumer,5,80,0.15
+ORD2260,2025-12-27,West,Accessories,USB-C Hub,Small Business,1,45,0.1
+ORD2444,2025-12-28,South,Accessories,USB-C Hub,Small Business,6,45,0.1
+ORD2510,2025-12-28,East,Laptops,Air 13 Laptop,Consumer,4,900,0
+ORD2381,2025-12-29,North,Accessories,Mechanical Keyboard,Small Business,2,80,0
+ORD2669,2025-12-29,South,Monitors,27in 4K Monitor,Consumer,1,420,0
+ORD2060,2025-12-30,North,Laptops,Pro 14 Laptop,Consumer,3,1200,0.15
+ORD2130,2025-12-30,West,Laptops,Pro 14 Laptop,Consumer,3,1200,0
+ORD2453,2025-12-30,South,Accessories,Wireless Mouse,Consumer,7,25,0
+ORD2558,2025-12-30,South,Software,Security Suite,Consumer,8,60,0.1
+ORD2607,2025-12-30,North,Laptops,Gaming 16 Laptop,Consumer,6,1600,0.05
+ORD3072,2025-12-30,East,Monitors,24in Monitor,Consumer,3,180,0.15
+ORD2035,2025-12-31,East,Accessories,Wireless Mouse,Consumer,9,25,0.05
+ORD2074,2025-12-31,East,Monitors,24in Monitor,Consumer,3,180,0
+ORD2728,2025-12-31,West,Accessories,Wireless Mouse,Small Business,5,25,0
+ORD2817,2025-12-31,West,Laptops,Air 13 Laptop,Consumer,4,900,0.15
+ORD3081,2025-12-31,West,Monitors,27in 4K Monitor,Small Business,5,420,0.05

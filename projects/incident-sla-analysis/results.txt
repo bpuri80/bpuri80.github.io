@@ -1,0 +1,87 @@
+﻿
+Q1. Overall SLA compliance and average resolution time
+total_incidents | sla_met_pct | avg_resolution_hrs
+3000 | 80.8 | 26.2
+
+Q2. SLA compliance by priority
+priority | incidents | sla_met_pct | avg_hrs
+P1 | 149 | 78.5 | 2.9
+P2 | 449 | 82.0 | 5.4
+P3 | 1303 | 81.3 | 16.9
+P4 | 1099 | 80.1 | 49.0
+
+Q3. Applications ranked by volume, with SLA and reopen rate (window function)
+application | incidents | sla_met_pct | reopen_pct | volume_rank
+Power BI Reports | 466 | 81.1 | 5.4 | 1
+LIMS | 396 | 80.3 | 5.8 | 2
+ERP Finance | 356 | 82.3 | 7.0 | 3
+Batch Records | 324 | 76.9 | 7.4 | 4
+Document Management | 318 | 82.1 | 5.3 | 5
+SDMS | 308 | 77.9 | 5.2 | 6
+CRM | 255 | 79.2 | 8.6 | 7
+Data Gateway | 244 | 86.1 | 4.5 | 8
+Training Portal | 200 | 76.0 | 4.5 | 9
+HR Portal | 133 | 91.0 | 6.0 | 10
+
+Q4. GxP vs non-GxP: does compliance overhead slow resolution?
+scope | incidents | avg_sla_consumed | sla_met_pct
+Non-GxP | 1454 | 0.66 | 82.8
+GxP | 1546 | 0.72 | 78.9
+
+Q5. Monthly trend with month-over-month change (CTE + LAG)
+month | incidents | prev_month | mom_change_pct
+2025-01 | 246 | None | None
+2025-02 | 246 | 246 | 0.0
+2025-03 | 231 | 246 | -6.1
+2025-04 | 244 | 231 | 5.6
+2025-05 | 260 | 244 | 6.6
+2025-06 | 261 | 260 | 0.4
+2025-07 | 246 | 261 | -5.7
+2025-08 | 267 | 246 | 8.5
+2025-09 | 237 | 267 | -11.2
+2025-10 | 266 | 237 | 12.2
+2025-11 | 259 | 266 | -2.6
+2025-12 | 237 | 259 | -8.5
+
+Q6. Top root causes per application (top 2 each, ROW_NUMBER)
+application | root_cause | cnt
+Batch Records | Connectivity | 53
+Batch Records | Configuration | 48
+CRM | Data Refresh Failure | 40
+CRM | Application Bug | 36
+Data Gateway | Connectivity | 163
+Data Gateway | Infrastructure | 16
+Document Management | Vendor Issue | 51
+Document Management | Connectivity | 46
+ERP Finance | Access / Permissions | 55
+ERP Finance | Infrastructure | 52
+HR Portal | Access / Permissions | 28
+HR Portal | Vendor Issue | 24
+LIMS | Configuration | 62
+LIMS | Access / Permissions | 57
+Power BI Reports | Data Refresh Failure | 269
+Power BI Reports | Access / Permissions | 36
+SDMS | Data Refresh Failure | 45
+SDMS | User Error | 44
+Training Portal | Application Bug | 33
+Training Portal | Configuration | 29
+
+Q7. Assignment group performance
+assignment_group | incidents | avg_hrs | sla_met_pct
+Vendor | 517 | 42.5 | 54.7
+Infrastructure | 490 | 32.9 | 70.4
+L3 Support | 519 | 30.6 | 74.8
+L2 Support | 1474 | 16.8 | 95.5
+
+Q8. Recurring-problem candidates: app + root cause with high volume
+application | root_cause | incidents | pct_of_all
+Power BI Reports | Data Refresh Failure | 269 | 16.0
+Data Gateway | Connectivity | 163 | 9.7
+LIMS | Configuration | 62 | 3.7
+LIMS | Access / Permissions | 57 | 3.4
+ERP Finance | Access / Permissions | 55 | 3.3
+Batch Records | Connectivity | 53 | 3.2
+ERP Finance | Infrastructure | 52 | 3.1
+Document Management | Vendor Issue | 51 | 3.0
+LIMS | Connectivity | 51 | 3.0
+Batch Records | Configuration | 48 | 2.9

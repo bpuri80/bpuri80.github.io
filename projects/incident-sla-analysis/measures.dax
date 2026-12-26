@@ -1,0 +1,41 @@
+// DAX measures for the Incident & SLA dashboard
+// Data model: 'incidents' fact table (import incidents.csv) + 'Date' dimension table.
+//
+// Power Query steps (Transform data):
+//   1. Set opened_at / resolved_at to Date/Time; resolution_hours, sla_hours to Decimal.
+//   2. Add column  SLA Met = if [resolution_hours] <= [sla_hours] then 1 else 0
+//   3. Create Date table:  Date = CALENDARAUTO()  then relate Date[Date] -> incidents[opened_date] (many-to-one)
+//
+// ---------------------------------------------------------------
+
+Total Incidents = COUNTROWS ( incidents )
+
+SLA Met % =
+DIVIDE ( SUM ( incidents[SLA Met] ), [Total Incidents] )
+
+SLA Breaches = [Total Incidents] - SUM ( incidents[SLA Met] )
+
+Avg Resolution Hrs = AVERAGE ( incidents[resolution_hours] )
+
+Reopen Rate =
+DIVIDE ( SUM ( incidents[reopened] ), [Total Incidents] )
+
+Incidents Last Month =
+CALCULATE ( [Total Incidents], DATEADD ( 'Date'[Date], -1, MONTH ) )
+
+MoM Change % =
+DIVIDE ( [Total Incidents] - [Incidents Last Month], [Incidents Last Month] )
+
+GxP SLA Met % =
+CALCULATE ( [SLA Met %], incidents[is_gxp] = 1 )
+
+Non-GxP SLA Met % =
+CALCULATE ( [SLA Met %], incidents[is_gxp] = 0 )
+
+// Share of all incidents for the selected app + cause (Pareto / recurring-problem visual)
+% of Total Incidents =
+DIVIDE ( [Total Incidents], CALCULATE ( [Total Incidents], ALL ( incidents ) ) )
+
+// Flag for conditional formatting: red when below the 95% target
+SLA Status =
+IF ( [SLA Met %] >= 0.95, "On target", "Below target" )
